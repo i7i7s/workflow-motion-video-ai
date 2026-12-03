@@ -51,3 +51,8 @@ Repository ini adalah **studio utama** untuk produksi video penjelasan (explaine
    - Untuk beat yang di-retime di `keys.json`, potong hanya beat tersebut (`watch_loop.py slice`) lalu tonton pada `20 fps`.
    - Review wajib berakhir dengan verdict tegas (`SHIP` atau `FIX <beat ids>`), dan **dibatasi maksimal 3 ronde** (Ronde 1 build `thinking_level: "high"`, ronde perbaikan `thinking_level: "medium"`). Catat setiap ronde di `review.md`.
 8. **Optimasi Gemini 4 Neon**: Taruh konteks statis (`SKILL.md`, aturan, schema) di awal prompt agar kena implicit cache (\$0.15/1M); set `max_output_tokens: 65536`; jangan kirim parameter usang (`temperature`, `top_p`, `top_k`, `thinking_budget`, `cached_content`).
+9. **Visual-First (80%+ Animasi, Minim Teks), Simetris Tengah, & Render Cepat**:
+   - **Minim Tulisan, Maksimalkan Animasi**: Dilarang memasang kotak header besar, kartu daftar poin/bullet panjang, atau panel teks yang menutupi panggung 3D/2D. Biarkan animasi visual mendominasi >80% bingkai; pakai teks hanya untuk angka/badge singkat (1–3 kata) + subtitle singkat sinkron kata.
+   - **Simetris Tengah 9:16 (Default)**: Pusatkan seluruh komposisi di `X = 540 px` (`X: 60..1020 px`, margin kiri-kanan seimbang); JANGAN menggeser layout ke kiri untuk tombol TikTok/Reels/Shorts kecuali diminta eksplisit oleh user.
+   - **Model 3D Akurat Mirip Asli**: Hindari silinder polos generik; bangun kontur bertingkat akurat (`img2threejs` / `LatheGeometry` dari foto referensi + `CanvasTexture` grafir nyata / saklar fisik / model `.glb` Blender).
+   - **Render Cepat**: Default **`30 FPS`** untuk video >45 detik (`60 FPS` opsional untuk teaser ≤30 detik), material WebGL efisien + PMREM envMap, dan `concurrency` tinggi di GPU RTX NVENC.

@@ -61,8 +61,8 @@ export function detectHardware() {
   ];
   const chromePath = chromeCandidates.find((p) => fs.existsSync(p)) || null;
 
-  // Safe concurrency balance for RTX 5060 8GB VRAM + Core Ultra 9 16T / 32GB RAM
-  const recommendedConcurrency = Math.max(2, Math.min(8, Math.floor(threads / 2)));
+  // High-throughput concurrency tuned for RTX 5060 8GB VRAM + Core Ultra 9 16T / 32GB RAM
+  const recommendedConcurrency = Math.max(4, Math.min(12, Math.floor(threads * 0.75)));
 
   return {
     cpuModel,
