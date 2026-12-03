@@ -7,7 +7,7 @@
 
   <!-- Title inside Safe Box -->
   <text x="32" y="138" fill="#F1F5F9" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="25" font-weight="800">VIEWFINDER TACTILE HUD</text>
-  <text x="32" y="164" fill="#8B95A5" font-family="Inter,Arial" font-size="13">Dispersi Foton RGB & Kaca ED</text>
+  <text x="32" y="164" fill="#8B95A5" font-family="Inter,Arial" font-size="13">Dispersi Foton RGB &amp; Kaca ED</text>
 
   <!-- Color Swatch Bar -->
   <g transform="translate(32, 184)">

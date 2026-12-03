@@ -76,6 +76,6 @@
   <g transform="translate(480, 315)">
     <text x="0" y="-33.300000000000004" fill="#FF6B1A" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="5">LOCAL GPU · 9:16 VERTICAL · MULTI-AGENT STUDIO</text>
     <text x="0" y="25.16" fill="#F8FAFC" font-family="'Segoe UI', 'Space Grotesk', Inter, Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="14">BUKAAN</text>
-    <text x="2" y="53.28" fill="#CBD5E1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="2">Universal Multi-Agent Video & Social Content Studio</text>
+    <text x="2" y="53.28" fill="#CBD5E1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="2">Universal Multi-Agent Video &amp; Social Content Studio</text>
   </g>
 </svg>

@@ -216,7 +216,15 @@ function makeProfilePicSvg(dark = true) {
 </svg>`;
 }
 
+function xmlEscape(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
 function makeBannerSvg(width, height, subtitle, isYoutube = false) {
+  const safeSub = xmlEscape(subtitle);
   const { defs, paths } = buildMarkPaths("color");
   const cx = width / 2;
   const cy = height / 2;
@@ -266,7 +274,7 @@ function makeBannerSvg(width, height, subtitle, isYoutube = false) {
   <g transform="translate(${textX}, ${cy})">
     <text x="0" y="${-titleSize * 0.45}" fill="#FF6B1A" font-family="Consolas, 'JetBrains Mono', monospace" font-size="${tagSize}" font-weight="700" letter-spacing="5">LOCAL GPU · 9:16 VERTICAL · MULTI-AGENT STUDIO</text>
     <text x="0" y="${titleSize * 0.34}" fill="#F8FAFC" font-family="'Segoe UI', 'Space Grotesk', Inter, Arial, sans-serif" font-size="${titleSize}" font-weight="800" letter-spacing="14">BUKAAN</text>
-    <text x="2" y="${titleSize * 0.72}" fill="#CBD5E1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="${subSize}" font-weight="500" letter-spacing="2">${subtitle}</text>
+    <text x="2" y="${titleSize * 0.72}" fill="#CBD5E1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="${subSize}" font-weight="500" letter-spacing="2">${safeSub}</text>
   </g>
 </svg>`;
 }
@@ -418,8 +426,8 @@ function buildThemePreviews() {
   <text x="42" y="72" fill="${c.muted}" font-family="Inter,Arial" font-size="12">${c.ref}</text>
 
   <!-- Title inside Safe Box -->
-  <text x="32" y="138" fill="${c.text}" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="25" font-weight="800">${c.title}</text>
-  <text x="32" y="164" fill="${c.muted}" font-family="Inter,Arial" font-size="13">${c.caption}</text>
+  <text x="32" y="138" fill="${c.text}" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="25" font-weight="800">${xmlEscape(c.title)}</text>
+  <text x="32" y="164" fill="${c.muted}" font-family="Inter,Arial" font-size="13">${xmlEscape(c.caption)}</text>
 
   <!-- Color Swatch Bar -->
   <g transform="translate(32, 184)">
@@ -492,10 +500,11 @@ async function main() {
     svgTasks.push({ svg, out: path.join(LOGO_DIR, `${wv.name}.png`), w: 2400, h: 640, transparent: true });
   }
 
-  // Update docs/logo.svg and docs/banner.svg so GitHub README displays the real BUKAAN aperture emblem!
+  // Update docs/logo.svg, docs/banner.svg, AND docs/banner.png (guaranteed crisp render on GitHub README!)
   fs.writeFileSync(path.join(DOCS_DIR, "logo.svg"), makeIconSvg("color", "none", 512), "utf8");
   const repoBannerSvg = makeBannerSvg(1500, 500, "Universal Multi-Agent AI Video & Social Content Studio", false);
   fs.writeFileSync(path.join(DOCS_DIR, "banner.svg"), repoBannerSvg, "utf8");
+  svgTasks.push({ svg: repoBannerSvg, out: path.join(DOCS_DIR, "banner.png"), w: 1500, h: 500, transparent: false });
 
   // Favicons & App Icons
   const faviconSvg = makeAppIconSvg(512, 112);
