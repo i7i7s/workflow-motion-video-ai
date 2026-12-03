@@ -1,0 +1,66 @@
+﻿[submodule "tools/bang-motion"]
+	path = tools/bang-motion
+	url = https://github.com/bangtutorial/bang-motion.git
+[submodule "tools/blender-skills"]
+	path = tools/blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+[submodule "tools/brag"]
+	path = tools/brag
+	url = https://github.com/latent-spaces/brag.git
+[submodule "tools/gemini-api-cli"]
+	path = tools/gemini-api-cli
+	url = https://github.com/google-gemini/gemini-api-cli.git
+[submodule "tools/gemini-demolab"]
+	path = tools/gemini-demolab
+	url = https://github.com/google-gemini/demolab.git
+[submodule "tools/gemini-skills"]
+	path = tools/gemini-skills
+	url = https://github.com/google-gemini/gemini-skills.git
+[submodule "tools/iart-motion-skills"]
+	path = tools/iart-motion-skills
+	url = https://github.com/iart-ai/motion-skills.git
+[submodule "tools/img2threejs"]
+	path = tools/img2threejs
+	url = https://github.com/img2threejs/img2threejs.git
+[submodule "tools/lemo-opuscar"]
+	path = tools/lemo-opuscar
+	url = https://github.com/lemomo-ai/lemo-opuscar.git
+[submodule "tools/openmotion"]
+	path = tools/openmotion
+	url = https://github.com/nexu-io/openmotion.git
+[submodule "tools/react-bits"]
+	path = tools/react-bits
+	url = https://github.com/DavidHDev/react-bits.git
+[submodule "tools/remotion-skills"]
+	path = tools/remotion-skills
+	url = https://github.com/remotion-dev/skills.git
+[submodule "tools/transitions-dev"]
+	path = tools/transitions-dev
+	url = https://github.com/Jakubantalik/transitions.dev.git
+[submodule "tools/iart-packs/data-animation-skills"]
+	path = tools/iart-packs/data-animation-skills
+	url = https://github.com/iart-ai/data-animation-skills.git
+[submodule "tools/iart-packs/explainer-video-skills"]
+	path = tools/iart-packs/explainer-video-skills
+	url = https://github.com/iart-ai/explainer-video-skills.git
+[submodule "tools/iart-packs/javascript-animation-skills"]
+	path = tools/iart-packs/javascript-animation-skills
+	url = https://github.com/iart-ai/javascript-animation-skills.git
+[submodule "tools/iart-packs/kinetic-typography-skills"]
+	path = tools/iart-packs/kinetic-typography-skills
+	url = https://github.com/iart-ai/kinetic-typography-skills.git
+[submodule "tools/iart-packs/manim-skills"]
+	path = tools/iart-packs/manim-skills
+	url = https://github.com/iart-ai/manim-skills.git
+[submodule "tools/iart-packs/map-animation-skills"]
+	path = tools/iart-packs/map-animation-skills
+	url = https://github.com/iart-ai/map-animation-skills.git
+[submodule "tools/iart-packs/tiktok-video-skills"]
+	path = tools/iart-packs/tiktok-video-skills
+	url = https://github.com/iart-ai/tiktok-video-skills.git
+[submodule "tools/iart-packs/webgl-animation-skills"]
+	path = tools/iart-packs/webgl-animation-skills
+	url = https://github.com/iart-ai/webgl-animation-skills.git
+[submodule "tools/iart-packs/youtube-video-skills"]
+	path = tools/iart-packs/youtube-video-skills
+	url = https://github.com/iart-ai/youtube-video-skills.git

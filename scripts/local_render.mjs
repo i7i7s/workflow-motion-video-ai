@@ -127,7 +127,7 @@ async function main() {
   fs.mkdirSync(outDir, { recursive: true });
 
   console.log("==============================================================");
-  console.log("  BUKAAN LOCAL GPU RENDER ENGINE (ZERO-PROMPT AUTO START)");
+  console.log("  WORKFLOW MOTION VIDEO AI — LOCAL GPU RENDER ENGINE");
   console.log("==============================================================");
   console.log(`  CPU         : ${hw.cpuModel} (${hw.threads} threads, ${hw.ramGB} GB RAM)`);
   console.log(`  GPU         : ${hw.gpuName || "Software / CPU"} (${hw.vramMiB} MiB VRAM)`);

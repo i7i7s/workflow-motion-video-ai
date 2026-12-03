@@ -1,4 +1,4 @@
-# Phase 2 — Riset TOP 5 Tema Visual untuk BUKAAN (Belum Dikunci — Menunggu Pilihan User)
+﻿# Phase 2 — Riset TOP 5 Tema Visual untuk Your Brand (Belum Dikunci — Menunggu Pilihan User)
 
 > **Status Pemilihan:** `PENDING_USER_CHOICE` (`config/themes/top5-themes.json` diset `activeTheme: null`).
 > Tidak ada satu pun tema yang diterapkan secara sepihak sebelum kamu memilih. Semua 5 tema disiapkan dalam struktur template JSON modular (`config/themes/top5-themes.json`) sehingga begitu kamu pilih (1 tema utama atau kombinasi hybrid), seluruh pipeline video & dashboard langsung mewarisi token warna, tipografi, dan gaya geraknya.
@@ -28,13 +28,13 @@ Setiap tema dilengkapi kartu pratinjau visual nyata (`docs/theme-previews/`):
 4. **Color Palette:**
    - Background: `#0B0D12` | Surface: `#151923`
    - Primary Text: `#F8FAFC` | Muted: `#94A3B8`
-   - Primary Accent: `#FF6B1A` (BUKAAN Orange) | Optical Ray Accent: `#38BDF8` (Cyan)
+   - Primary Accent: `#FF6B1A` (Your Brand Orange) | Optical Ray Accent: `#38BDF8` (Cyan)
 5. **Typography:** Display `Space Grotesk / Inter Tight Bold` · Body `Inter` · Telemetry/Spec `JetBrains Mono`.
 6. **Gaya Motion Graphics:** *Exploded assembly* bertingkat berbasis fisika pegas (*spring overshoot*), interaksi mekanis nyata (aperture mengembang/menyempit sambil mengubah lebar berkas cahaya), gerak kamera orbital kontinu dengan perubahan FOV halus.
 7. **Transisi & Animasi:** Match-cut menembus elemen kaca (*Z-depth push-through*), transisi bilah iris mekanis, dan *magnetic snap reassembly* dengan micro-recoil.
 8. **Contoh Penerapan Konten Edukasi Kamera:** Bedah isi **Sony FE 70–200mm f/2.8 GM OSS II** — lens hood berputar lepas, bodi magnesium membelah, 17 elemen kaca meluncur berurutan sesuai bobotnya, 4 motor XD linear menggerakkan grup fokus, dan sinar cahaya membelok tepat ke sensor full-frame.
 9. **Kelebihan & Kekurangan:**
-   - ✅ **Kelebihan:** Terlihat paling premium/mahal di layar OLED HP; sangat menyatu dengan logo oranye BUKAAN; membuat mekanisme tersembunyi di dalam lensa/kamera bisa dilihat langsung.
+   - ✅ **Kelebihan:** Terlihat paling premium/mahal di layar OLED HP; sangat menyatu dengan logo oranye Your Brand; membuat mekanisme tersembunyi di dalam lensa/kamera bisa dilihat langsung.
    - ⚠️ **Kekurangan:** Pembuatan aset 3D membutuhkan waktu lebih tinggi daripada 2D; pencahayaan/shader kaca harus teliti agar tidak terlihat gelap atau datar.
 10. **Tools & Teknologi Cocok:** Remotion + Three.js (`@remotion/three`), Blender 5.3, FFmpeg NVENC, Lemo-Opuscar (`teardown`).
 
@@ -148,6 +148,6 @@ Setiap tema dilengkapi kartu pratinjau visual nyata (`docs/theme-previews/`):
 | **Kecepatan Produksi** | ★★★☆☆ | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★☆☆ |
 | **Ramah Pemula / Viral** | ★★★★☆ | ★★★★☆ | ★★★★★ | ★★★★★ | ★★★★☆ |
 | **Cocok Lintas Niche (General)** | ★★★★☆ | ★★★★★ | ★★★★★ | ★★★★★ | ★★★☆☆ |
-| **Harmoni dgn Logo Oranye BUKAAN** | ★★★★★ | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ |
+| **Harmoni dgn Logo Oranye Your Brand** | ★★★★★ | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★★ |
 
 > **Cara Memilih:** Kamu bisa memilih **1 tema utama** ATAU kombinasi **Hybrid Feed** (misalnya: **70% Tema #1 Dark Teardown** untuk seri bedah gear + **20% Tema #2 Swiss Blueprint** untuk edukasi cepat + **10% Tema #4 Editorial Collage** untuk sejarah/storytelling). Begitu kamu konfirmasi pilihanmu, kita kunci ke `config/themes/top5-themes.json` dan jadikan template default semua episode berikutnya!

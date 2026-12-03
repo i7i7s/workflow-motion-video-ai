@@ -27,12 +27,6 @@ outputs/*
 *.m4a
 *.ogg
 
-# === Third-Party Cloned Toolkits (re-installed cleanly via scripts/setup.ps1 or setup.sh) ===
-tools/*
-!tools/manifest.json
-!tools/neon-render-loop/
-!tools/neon-render-loop/**
-
 # === Third-Party Copied Skills (keep custom core studio skills tracked!) ===
 .agents/skills/*
 !.agents/skills/neon-render-loop/

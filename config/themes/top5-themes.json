@@ -1,4 +1,4 @@
-{
+﻿{
   "activeTheme": null,
   "selectionStatus": "PENDING_USER_CHOICE",
   "note": "Do NOT auto-lock a channel theme. User selects one primary theme (or a 70/20/10 mix) after reviewing docs/RESEARCH_TOP5_THEMES.md and the visual preview cards.",
@@ -30,7 +30,7 @@
       "transitions": "Match-cut Z-depth push-through into glass elements, iris-blade mechanical wipe, magnetic snap reassembly.",
       "cameraExample": "Bongkar 17 elemen lensa Sony 70-200mm GM II: lens hood berputar lepas, barrel membelah halus, elemen XA & Super ED meluncur bertahap, cahaya membelok lewat aperture 11 bilah ke sensor.",
       "tools": ["Remotion", "Three.js / R3F", "Blender 5.3", "FFmpeg NVENC", "Lemo-Opuscar (`teardown`)"],
-      "pros": ["Nilai produksi paling mahal & thumb-stopping di layar OLED HP", "Sangat cocok dengan logo oranye BUKAAN", "Membuat optik & mekanika internal yang tak bisa difilmkan jadi nyata"],
+      "pros": ["Nilai produksi paling mahal & thumb-stopping di layar OLED HP", "Sangat cocok dengan logo oranye Your Brand", "Membuat optik & mekanika internal yang tak bisa difilmkan jadi nyata"],
       "cons": ["Waktu modeling/coding 3D lebih tinggi dibanding 2D", "Perlu pencahayaan rim-light & glass shader yang teliti agar tidak terlihat gelap/datar"]
     },
     {
@@ -58,7 +58,7 @@
       },
       "motionStyle": "3-tier ink line drawing reveal, 45-degree technical hatching, crisp spring-snap callout ticks, diagram-first precision.",
       "transitions": "Paper blueprint slide-pan, orthographic cross-section wipe, geometric grid snap.",
-      "cameraExample": "Kenapa Lensa 50mm f/1.2 Jauh Lebih Besar & Mahal dari f/1.8? — diagram penampang kertas putih dengan garis jalur cahaya oranye membandingkan diameter bukaan & lingkaran cahaya secara matematis.",
+      "cameraExample": "Kenapa Lensa 50mm f/1.2 Jauh Lebih Besar & Mahal dari f/1.8? — diagram penampang kertas putih dengan garis jalur cahaya oranye membandingkan diameter Your Brand & lingkaran cahaya secara matematis.",
       "tools": ["Remotion SVG + Three.js Wireframe/Toon", "HyperFrames", "GSAP", "ManimGX", "Lemo-Opuscar (`hardcore-info`)"],
       "pros": ["Kontras baca paling tinggi di layar HP terang/outdoor", "Sangat kontras & standout di feed TikTok/Reels yang mayoritas gelap", "Produksi cepat & sangat konsisten sebagai template"],
       "cons": ["Kurang dramatis untuk konten pamer fisik produk mewah jika tanpa 3D shading", "Butuh disiplin grid tipografi agar tidak terasa seperti buku teks kaku"]

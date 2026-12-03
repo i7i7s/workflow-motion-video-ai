@@ -47,16 +47,17 @@ function buildSmartLocalPack({ brand, topic, niche, facts, hook, cta }) {
   const cleanHook = stripDashes(hook || `Pernah penasaran apa isi di dalam ${cleanTopic}?`);
   const cleanCta = stripDashes(cta || "Tulis di kolom komentar gear atau topik apa lagi yang mau kita bedah selanjutnya.");
 
+  const brandTag = brand.toLowerCase().replace(/[^a-z0-9]/g, "") || "mychannel";
   const isCamera = /lensa|kamera|sony|canon|nikon|fujifilm|aperture|sensor|optik/i.test(`${topic} ${niche}`);
   const hashtagsTikTok = isCamera
-    ? "#bukaan #fotografiindonesia #videografi #lensakamera #sonygm2 #edukasikamera"
-    : `#${brand.toLowerCase()} #edukasisingkat #teknologi #motiongraphics #belajarbareng`;
+    ? `#${brandTag} #fotografiindonesia #videografi #lensakamera #edukasikamera`
+    : `#${brandTag} #edukasisingkat #teknologi #motiongraphics #belajarbareng`;
   const hashtagsReels = isCamera
-    ? "#bukaan #bedahlensa #sonyalphaid #sony70200gm2 #fotografiindonesia #videograferindonesia #kameraid #optikkamera #gearheadid #kontenedukasi"
-    : `#${brand.toLowerCase()} #kontenedukasi #explainervideo #animasi3d #kreatifindonesia #belajarteknologi`;
+    ? `#${brandTag} #bedahlensa #fotografiindonesia #videograferindonesia #kameraid #optikkamera #kontenedukasi`
+    : `#${brandTag} #kontenedukasi #explainervideo #animasi3d #kreatifindonesia #belajarteknologi`;
   const hashtagsShorts = isCamera
-    ? "#shorts #fotografi #sony70200gm2 #bukaan #edukasikamera"
-    : `#shorts #${brand.toLowerCase()} #edukasi #teknologi`;
+    ? `#shorts #fotografi #${brandTag} #edukasikamera`
+    : `#shorts #${brandTag} #edukasi #teknologi`;
 
   return `# Social Publishing Pack: ${cleanTopic}
 
@@ -116,7 +117,7 @@ ${cleanCta}
 ${hashtagsShorts}
 
 **Tags YouTube (Salin ke Kolom Tag):**
-${isCamera ? "sony 70 200 gm ii, bedah lensa kamera, cara kerja lensa kamera, fotografi indonesia, edukasi kamera, bukaan, sony alpha indonesia, animasi 3d lensa" : `${brand.toLowerCase()}, edukasi visual, explainer indonesia, animasi 3d, cara kerja teknologi`}
+${isCamera ? `${brandTag}, bedah lensa kamera, cara kerja lensa kamera, fotografi indonesia, edukasi kamera, animasi 3d lensa` : `${brandTag}, edukasi visual, explainer indonesia, animasi 3d, cara kerja teknologi`}
 
 ## 5. Jadwal Posting & Interaksi Komentar
 
@@ -136,10 +137,10 @@ Halo! Makasih banget sudah mampir ke ${brand}. Video bedah 3D seperti ini kita r
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const slug = args.slug || "episode-01";
-  const brand = args.brand || "BUKAAN";
-  const topic = args.topic || "Sony FE 70 200mm f/2.8 GM OSS II";
-  const niche = args.niche || "Fotografi & Optik";
-  const facts = args.facts || "17 elemen kaca dalam 14 grup termasuk elemen XA dan Super ED, 11 bilah aperture melingkar, 4 motor linear XD, dan bobot 1.045 gram yang 29 persen lebih ringan dari generasi pertama";
+  const brand = args.brand || "MyChannel";
+  const topic = args.topic || "How Modern Hardware Works Inside";
+  const niche = args.niche || "Technology & Education";
+  const facts = args.facts || "Key verified engineering facts and measurable performance specs";
   const hook = args.hook || "";
   const cta = args.cta || "";
 

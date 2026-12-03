@@ -15,8 +15,7 @@
     "qc:video": "node scripts/qc_video.mjs",
     "vo:elevenlabs": "node scripts/elevenlabs_tts.mjs",
     "social:pack": "node scripts/generate_social_pack.mjs",
-    "ref:brief": "node scripts/reference_brief.mjs",
-    "brand:build": "node scripts/build_brand_and_previews.mjs"
+    "ref:brief": "node scripts/reference_brief.mjs"
   },
   "keywords": [
     "ai-video",

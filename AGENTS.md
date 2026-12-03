@@ -16,10 +16,10 @@
 - `.agents/skills/cinematography-transitions/SKILL.md` — Professional videographer camera motion, spring physics & seamless transitions skill.
 - `.agents/skills/neon-render-loop/SKILL.md` — Self-reviewing animation render loop.
 - `workflow/guides/` — ElevenLabs voice direction, 9:16 Social Safe Areas, and Optional Reference Image workflow.
-- `config/themes/` — Reusable theme templates (`bukaan-signature-fusion.json` fused from Lemo-Opuscar + `top5-themes.json`).
-- `scripts/` — `local_render.mjs` (GPU NVENC), `qc_video.mjs`, `elevenlabs_tts.mjs` (official JS SDK), `elevenlabs_vo.py`, `generate_social_pack.mjs`, `reference_brief.mjs`, `safe-areas.mjs`, `build_brand_and_previews.mjs`.
+- `config/themes/` — Reusable theme templates (`optical-lab-fusion.json` fused from Lemo-Opuscar + `top5-themes.json`).
+- `scripts/` — `local_render.mjs` (GPU NVENC), `qc_video.mjs`, `elevenlabs_tts.mjs` (official JS SDK), `elevenlabs_vo.py`, `generate_social_pack.mjs`, `reference_brief.mjs`, `safe-areas.mjs`.
 - `templates/agent-outputs/` — Reusable, human-readable Markdown templates for every agent stage.
-- `brand/bukaan/` — Complete production logo/icon/banner brand asset kit (SVG, high-res transparent PNG, ICO, social banners).
+- `tools/` — All 22 integrated open-source video, 3D & motion toolkits linked cleanly as Git Submodules (`tools/README.md`).
 - `CREDITS.md` — Complete attribution, SPDX licenses, and open-source vs. paid API guide.
 
 ## 3. The 13-Agent Pipeline (Optimal Execution Order)

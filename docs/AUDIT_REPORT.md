@@ -1,4 +1,4 @@
-# Phase 1 — Complete System, Hardware & Animation Audit Report
+﻿# Phase 1 — Complete System, Hardware & Animation Audit Report
 
 > Audit date: 2026-12-03 | Scope: Full repository (`workflow-motion-video-ai`), local hardware stack (`Intel Core Ultra 9 + RTX 5060`), and 10-second pilot render (`sony-70-200-gm2-teardown`).
 
@@ -30,13 +30,13 @@
 4. **Wrong Default Aspect Ratio & Zero Platform Safe Areas:** Pilot rendered at `1920×1080` (16:9) instead of vertical `1080×1920` (9:16) for TikTok / IG Reels / YT Shorts, with zero visual guardrails against platform UI overlays (Like, Comment, Share, Username, Caption, Audio bar).
 5. **ElevenLabs JS SDK & Official CLI Onboarding Missing:** Only Python script existed; Node.js studio backend lacked `@elevenlabs/elevenlabs-js` + `.env` autoloader + official CLI onboarding verification.
 6. **Incomplete Tool Attribution (`CREDITS.md`):** Third-party libraries and open-source toolkits in `tools/manifest.json` lacked a central SPDX license & attribution register.
-7. **Incomplete BUKAAN Brand Asset Suite:** Only placeholder repo SVG existed; the user's real aperture-blade "B" emblem hadn't been vectorized into full SVG/PNG (color/light/dark/mono, icon/wordmark, favicons, app icons, profile pictures, YouTube & social banners).
+7. **Incomplete Your Brand Brand Asset Suite:** Only placeholder repo SVG existed; the user's real aperture-blade "B" emblem hadn't been vectorized into full SVG/PNG (color/light/dark/mono, icon/wordmark, favicons, app icons, profile pictures, YouTube & social banners).
 
 ---
 
 ## 3. Code-Level Motion Audit: Why the 70–200mm Pilot Felt Stiff ("Kaku")
 
-Direct inspection of `PER KAMERAAN/ep01-sony-70-200-gm2-teardown/src/{camera.ts,Lens3D.tsx,Scene.tsx,HudOverlay.tsx}` and `keys.json` identified **7 exact root causes**:
+Direct inspection of `projects/sample-teardown/src/{camera.ts,Lens3D.tsx,Scene.tsx,HudOverlay.tsx}` and `keys.json` identified **7 exact root causes**:
 
 | # | Root Cause (Exact File & Line) | Visual Symptom | Fix in Phase 3 (9:16 v2) |
 |---|---|---|---|

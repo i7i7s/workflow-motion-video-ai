@@ -1,7 +1,7 @@
 {
-  "themeId": "bukaan-optical-lab-fusion",
-  "name": "BUKAAN Optical Lab Fusion",
-  "status": "ACTIVE_SIGNATURE",
+  "themeId": "optical-lab-fusion",
+  "name": "Optical Lab Fusion (Lemo-Opuscar 4-Style Synthesis)",
+  "status": "REUSABLE_TEMPLATE",
   "selectedBy": "Creative Director Synthesis (Fused from Lemo-Opuscar 99-Style Library)",
   "sourceStylesFused": [
     {
@@ -14,11 +14,11 @@
     },
     {
       "lemoStyle": "precise-mechanism",
-      "contribution": "Functional color-coded subsystem clarity (Orange = active hero/XA glass/aperture, Cyan = optical ray/Super ED, Emerald = ED glass/AF lock, Silver = precision rails), one focal label at a time"
+      "contribution": "Functional color-coded subsystem clarity (Orange = active hero, Cyan = primary energy/signal path, Emerald = secondary precision subsystem, Silver = structural mechanics), one focal label at a time"
     },
     {
       "lemoStyle": "hardcore-info",
-      "contribution": "Draw-on plotter-style leader lines, crisp technical mono units, directional light path flooding from entry glass to sensor target"
+      "contribution": "Draw-on plotter-style leader lines, crisp technical mono units, directional flow flooding from source to target"
     }
   ],
   "canvas": {
@@ -36,8 +36,8 @@
     "textMuted": "#94A3B8",
     "accentPrimary": "#FF6B1A",
     "accentGlow": "#FFA52B",
-    "opticCyan": "#38BDF8",
-    "opticEmerald": "#34D399",
+    "signalCyan": "#38BDF8",
+    "signalEmerald": "#34D399",
     "metalSilver": "#CBD5E1"
   },
   "typography": {
@@ -48,12 +48,12 @@
   "cameraAndMotion": {
     "fps": 60,
     "cameraPath": "Continuous C1-smooth orbital dolly + dynamic FOV rack + micro breathing",
-    "separation": "Bayonet unlock twist -> barrel peel -> mass-weighted staggered cascade with spring overshoot",
+    "separation": "Unlock anticipation -> shell peel -> mass-weighted staggered cascade with spring overshoot",
     "reassembly": "Bottom-up rapid magnetic snap lock + 2-frame camera recoil settle",
-    "audioBridge": "J-cut anticipation whoosh + L-cut glass resonance + ElevenLabs storytelling VO at -14 LUFS"
+    "audioBridge": "J-cut anticipation whoosh + L-cut glass resonance + voiceover at -14 LUFS"
   },
   "nicheAdaptability": {
     "generalPurpose": true,
-    "note": "Swap only 3D/2D subject geometry and subsystem labels to apply this exact high-retention fusion look to cameras, smartphones, audio gear, automotive, AI hardware, finance, or science explainers."
+    "note": "Swap only 3D/2D subject geometry, brand palette, and subsystem labels to apply this template across tech, cameras, automotive, science, finance, hardware, or education."
   }
 }

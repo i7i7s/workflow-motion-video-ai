@@ -1,6 +1,6 @@
 # Social Media 9:16 Safe Area Guidelines (`1080 × 1920`)
 
-Every vertical video exported by **BUKAAN AI Content Studio** (`1080 × 1920`, `9:16`) must keep critical text, subtitles, brand marks, callouts, and hero mechanical details strictly inside the **Universal Safe Zone** so nothing is blocked by platform UI overlays on **TikTok**, **Instagram Reels**, or **YouTube Shorts**.
+Every vertical video exported by **workflow-motion-video-ai** (`1080 × 1920`, `9:16`) must keep critical text, subtitles, brand marks, callouts, and hero mechanical details strictly inside the **Universal Safe Zone** so nothing is blocked by platform UI overlays on **TikTok**, **Instagram Reels**, or **YouTube Shorts**.
 
 ---
 
