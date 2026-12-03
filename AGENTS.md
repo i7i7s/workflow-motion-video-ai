@@ -17,7 +17,8 @@
 - `.agents/skills/neon-render-loop/SKILL.md` — Self-reviewing animation render loop.
 - `workflow/guides/` — ElevenLabs voice direction, 9:16 Social Safe Areas, and Optional Reference Image workflow.
 - `config/themes/` — Reusable theme templates (`optical-lab-fusion.json` fused from Lemo-Opuscar + `top5-themes.json`).
-- `scripts/` — `local_render.mjs` (GPU NVENC), `qc_video.mjs`, `elevenlabs_tts.mjs` (official JS SDK), `elevenlabs_vo.py`, `generate_social_pack.mjs`, `reference_brief.mjs`, `safe-areas.mjs`.
+- `lib/motion-engine/` — Reusable studio extreme motion graphics library (`physics.ts`, `audio-reactive.ts`, `presets.ts` [10 composable presets], `three-vfx.tsx` [volumetric lights, 7-mode particle system, animated depth grids], `kinetic-type.tsx` [masked headlines, dynamic transitions, HUD rings]).
+- `scripts/` — `local_render.mjs` (GPU NVENC), `qc_video.mjs`, `qc_motion.mjs` (static-frame & motion energy QC), `extract_audio_envelope.py` (DSP audio-reactive envelope), `elevenlabs_tts.mjs`, `elevenlabs_vo.py`, `generate_social_pack.mjs`, `reference_brief.mjs`, `safe-areas.mjs`.
 - `templates/agent-outputs/` — Reusable, human-readable Markdown templates for every agent stage.
 - `tools/` — All 22 integrated open-source video, 3D & motion toolkits linked cleanly as Git Submodules (`tools/README.md`).
 - `CREDITS.md` — Complete attribution, SPDX licenses, and open-source vs. paid API guide.

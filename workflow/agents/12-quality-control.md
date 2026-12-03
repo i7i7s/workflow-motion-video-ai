@@ -13,10 +13,11 @@ Menjadi **pengawas kualitas independen** yang menonton hasil render frame demi f
 
 ## Responsibilities (4-Layer Verification Protocol)
 
-### Layer 1 — Technical & Audio Probe (Automated)
-Jalankan `ffprobe` / `ffmpeg` untuk memverifikasi:
-- Resolusi, fps, durasi tepat, tidak ada frame hitam (`blackdetect`) atau frame beku berkepanjangan (`freezedetect`).
-- Stream audio aktif, loudness ≈ `-14 LUFS`, tidak ada clipping (`> -1.0 dBTP`).
+### Layer 1 — Technical, Audio & Motion Dynamics Probe (Automated)
+Jalankan `scripts/qc_video.mjs` (`npm run qc:video`) DAN `scripts/qc_motion.mjs` (`npm run qc:motion`) untuk memverifikasi secara matematis:
+- Resolusi `1080×1920` (9:16), fps tepat (`60` / `30`), durasi akurat, `0` frame hitam (`blackdetect`).
+- Stream audio aktif, loudness ≈ `-14 LUFS`, tidak ada clipping (`<= -1.0 dBTP`).
+- **Motion & Static-Frame Analysis (`qc_motion.mjs`):** Tidak ada span statis/beku melebihi `1.5 detik`, energi gerak visual hidup di tiap scene, serta variasi kontras pacing (`Peak/Avg >= 1.4x`) — plus 10-Point Studio Animation Visual Audit Checklist (gerak tidak kaku, setiap objek bergerak punya tujuan, transisi mulus, kamera tidak monoton, 0 tabrakan visual, motion blur & depth tepat, nyaman di HP, konsisten, mendukung narasi).
 
 ### Layer 2 — Stills & Contact Sheet (Tangkap Bug Layout Murah!)
 - Render stills pada frame kunci tiap beat dan buat contact sheet 1 frame/detik:

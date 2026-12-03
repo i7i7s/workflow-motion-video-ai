@@ -13,6 +13,8 @@
     "render:probe": "node scripts/local_render.mjs --probe",
     "render:local": "node scripts/local_render.mjs",
     "qc:video": "node scripts/qc_video.mjs",
+    "qc:motion": "node scripts/qc_motion.mjs",
+    "audio:envelope": ".venv\\Scripts\\python.exe scripts/extract_audio_envelope.py",
     "vo:elevenlabs": "node scripts/elevenlabs_tts.mjs",
     "social:pack": "node scripts/generate_social_pack.mjs",
     "ref:brief": "node scripts/reference_brief.mjs"

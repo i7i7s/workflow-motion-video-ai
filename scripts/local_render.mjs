@@ -256,7 +256,17 @@ async function main() {
       "node",
       [`"${qcScript}"`, `"${finalVideo}"`, `--expected-fps=${preset.fps}`, `--expected-width=${preset.width}`, `--expected-height=${preset.height}`, `--out="${path.join(outDir, "qc-report.md")}"`],
       process.cwd(),
-      "QC Verification"
+      "QC Video Technical Verification"
+    );
+  }
+
+  const qcMotionScript = path.resolve(process.cwd(), "scripts", "qc_motion.mjs");
+  if (fs.existsSync(qcMotionScript)) {
+    runCmd(
+      "node",
+      [`"${qcMotionScript}"`, `"${finalVideo}"`, `--out="${path.join(outDir, "qc-motion-report.md")}"`],
+      process.cwd(),
+      "QC Motion & Static-Frame Verification"
     );
   }
 
