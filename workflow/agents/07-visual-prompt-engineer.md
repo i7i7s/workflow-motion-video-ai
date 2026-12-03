@@ -16,15 +16,20 @@ Menjembatani cerita + audio timestamp menjadi **spesifikasi visual teknis yang p
    - Tetapkan kurva easing **per keyframe** (`in` untuk jatuh/akselerasi, `out` untuk mendarat halus, `inOut` untuk kamera/garis, `back` untuk pop overshoot) + tandai `contact` frame untuk *squash & stretch*.
 2. **Tentukan `engine_track` Terbaik per Shot (Hybrid Routing):**
    - `ai-i2v`: visual fotorealis, manusia, atmosfer sinematik.
-   - `code-anatomy` / `code-threejs`: mesin isometrik, bedah lensa/kamera 3D, *exploded teardown*.
-   - `code-remotion` / `code-hyperframes`: tipografi kinetik, perbandingan angka, HUD kamera, kartu informasi.
-   - `code-manim` / `code-data`: kurva optik, histogram, grafik matematika, peta.
+   - `code-anatomy` / `code-threejs`: mesin isometrik, bedah produk/objek 3D, *exploded teardown*.
+   - `code-remotion` / `code-hyperframes`: tipografi kinetik, perbandingan angka, HUD antarmuka, kartu informasi.
+   - `code-manim` / `code-data`: kurva matematika, grafik data, diagram sains, peta.
    - `code-explainer`: kolase/jurnalisme visual/kartun panggung (`bang-motion` / `lemo-opuscar`).
    - `hybrid`: footage `ai-i2v` sebagai latar + overlay kode (label, garis anotasi, HUD, caption).
 3. **Tulis Prompt Gambar & Video Berstandar Produksi (untuk shot `ai-i2v` & `hybrid`):**
-   - Wajib menyertakan *Canonical Prompt Anchor* dari `06_character_bible.md` + parameter kamera spesifik (focal length mis. `85mm f/1.4`, sudut kamera, pencahayaan, arah gerak, mood, rasio aspek) + *negative constraints* (tanpa teks acak/watermark/distorsi).
+   - Wajib menyertakan *Canonical Prompt Anchor* dari `06_character_bible.md` + parameter sinematografi spesifik (framing, sudut kamera, pencahayaan, arah gerak, mood, rasio aspek) + *negative constraints* (tanpa teks acak/watermark/distorsi).
    - Untuk rangkaian klip berkesinambungan (`chain`), definisikan keyframe awal (`K_i`) dan keyframe akhir (`K_{i+1}`) yang hanya membawa **1 perubahan aksi utama per klip**.
-4. **Rencanakan SFX & Transisi per Cut:** Tentukan transisi bermakna (*match-cut*, *whip-pan*, *iris/aperture wipe*, *zoom-through* — bukan fade generik!) dan cue SFX per aksi visual.
+4. **Rencanakan SFX & Transisi per Cut:** Tentukan transisi bermakna (*match-cut*, *whip-pan*, *mask/shape wipe*, *zoom-through* — bukan fade generik!) dan cue SFX per aksi visual.
+
+## Tools Used
+- **`workflow/schemas/shotlist.schema.json` & `keys.schema.json`:** validasi struktur shotlist & timing frame.
+- **`tools/neon-render-loop/watch_loop.py ref-keys`:** ekstraksi opsional ritme & easing dari klip referensi ke `keys.json` (*TAKE rhythm, LEAVE design*).
+- **Template Output:** `templates/agent-outputs/07_shotlist_prompts.md` (versi Markdown mudah dibaca) + `07_shotlist_prompts.json` + `keys.json`.
 
 ## Output Artifacts
 1. `projects/<slug>/07_shotlist_prompts.json` (valid terhadap `workflow/schemas/shotlist.schema.json`).

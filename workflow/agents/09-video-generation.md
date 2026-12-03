@@ -31,6 +31,11 @@ Pilih engine yang paling tepat sesuai `07_shotlist_prompts.json`:
 4. **Pisahkan Timing & Copy:** Baca semua frame & kurva easing dari `keys.json` (`key()` & `useSquash()`), dan taruh teks/warna di Zod `sceneSchema`.
 5. **Satu Aksi Utama per Shot + Ruang Bernapas:** Beri *hold* ≥ 0.5–1.0 detik setelah informasi kunci mendarat agar terbaca di layar HP.
 
+## Tools Used
+- **Track A (AI I2V):** Veo / Kling / Sora / Runway / fal.ai + **FFmpeg** (normalisasi fps, resolusi, dan codec klip mentah).
+- **Track B (Code 2D/3D):** **Remotion** (`@remotion/three`, `zod`, `key-helper.ts`), **HyperFrames**, **Three.js / R3F**, **GSAP**, **ManimGX**, **Anatomy**, **img2threejs**, **Lemo-Opuscar**, **Bang Motion**, **Playwright/Puppeteer**.
+- **Template Output:** `templates/agent-outputs/09_video_generation_log.md`.
+
 ## Output Artifacts
 - Klip video terstandarisasi di `projects/<slug>/shots/` (untuk Track A & pre-render ManimGX/3D).
 - Source kode scene di `projects/<slug>/src/` (untuk Track B).

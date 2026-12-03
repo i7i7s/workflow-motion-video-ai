@@ -10,10 +10,14 @@ Merancang **3 detik pertama yang mematikan *scroll*** — menggabungkan kalimat 
 ## Responsibilities
 1. **Buat 5–7 Opsi Hook dari Pola Terbukti:**
    - **Open Loop / Misteri:** membuka celah rasa ingin tahu yang baru ditutup di akhir video.
-   - **Negation / Contrarian:** mematahkan kebiasaan/mitos umum (*"Stop naikkan ISO sebelum cek 1 hal ini..."*).
+   - **Negation / Contrarian:** mematahkan kebiasaan/mitos umum (*"Stop melakukan X sebelum kamu tahu 1 fakta ini..."*).
    - **Visual Shock / Perbandingan Ekstrem:** langsung memperlihatkan hasil kontras di Frame 0.
    - **Direct Promise / Value Cepat:** janji konkret + batas waktu jelas.
    - **Pattern Interrupt:** gerak kamera/objek tak terduga + SFX tajam di 0.2 detik pertama.
+
+## Tools Used
+- **Retention & Hook Frameworks:** analisis pola pembuka 0–3 detik & desain Frame 0 thumbnail.
+- **Template Output:** `templates/agent-outputs/03_hooks.md`.
 2. **Aturan Frame 0 (Wajib):**
    - **Dilarang keras fade-from-black di Frame 0.** Frame 0 adalah thumbnail otomatis di feed.
    - 85% penonton sosial media menonton tanpa suara di 2 detik awal → tulis teks layar maksimal **3–6 kata** dengan kontras tinggi di dalam *safe area*.

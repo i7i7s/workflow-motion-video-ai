@@ -21,6 +21,10 @@ Menulis naskah narasi voiceover (VO) dan/atau dialog karakter yang **enak diucap
    - Jangan gunakan tag SSML usang seperti `<break>` pada Eleven v3/v4 — gunakan tanda baca alami: `…` (jeda ragu), `—` (jeda dramatis), `.` (jeda penuh).
 5. **Pecah per Segmen & Subtitle Chunk:** Tandai batas segmen (`[BEAT b1]`, `[BEAT b2]`, ...) agar sinkron 1-ke-1 dengan `04_story_structure.md` dan batas subtitle (≤ 4–7 kata per chunk vertikal).
 
+## Tools Used
+- **`workflow/guides/elevenlabs-voice-direction.md`:** panduan lengkap nada/emosi (`cheerful`, `curious`, `documentary`, `dramatic`, `warm`, `energetic`, `empathetic`) & tanda baca jeda.
+- **Template Output:** `templates/agent-outputs/05_script.md`.
+
 ## Output Artifact (`projects/<slug>/05_script.md`)
 - Metadata: Bahasa, target durasi, total kata, estimasi durasi VO, daftar karakter/pembicara.
 - **Versi Bersih (Clean Script):** per beat, tanpa tag ElevenLabs (untuk review manusia & subtitle).

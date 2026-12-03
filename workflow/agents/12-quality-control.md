@@ -62,6 +62,12 @@ Catat temuan di `projects/<slug>/out/review.md` menggunakan format `tools/neon-r
 - `projects/<slug>/out/sheet.png`
 - `projects/<slug>/out/review.md` (audit lengkap Ronde 1–3 + verdict akhir)
 
+## Tools Used
+- **FFmpeg & FFprobe:** deteksi frame hitam (`blackdetect`), frame beku (`freezedetect`), audit loudness (`loudnorm`), ekstraksi contact sheet 1 fps (`select`/`tile`), dan pemotongan beat tunggal (`-ss`/`-to`).
+- **`tools/neon-render-loop/watch_loop.py` + `review_prompt.md`:** review video 10 fps (`low`/`default`) & 20 fps beat-slice via Gemini 4 Neon (atau strip PNG untuk Claude/GPT multimodal vision).
+- **Remotion (`npx remotion still`) / HyperFrames (`npx hyperframes check --json` & `snapshot`):** verifikasi stills, layout, dan kontras sebelum render penuh.
+- **Template Output:** `templates/agent-outputs/12_quality_control_report.md`.
+
 ## Quality Gate (Final Sign-Off)
 - [ ] Semua 4 layer pemeriksaan telah dijalankan dengan bukti visual nyata (bukan asumsi kode).
 - [ ] Verdict tegas (`SHIP` atau eskalasi manusia setelah Ronde 3).

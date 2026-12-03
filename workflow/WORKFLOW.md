@@ -61,11 +61,11 @@ Setiap shot di `07_shotlist_prompts.json` wajib diberi label `engine_track` agar
 
 | Tipe Shot | Track | Engine Rekomendasi | Alasan |
 |---|---|---|---|
-| Diagram cara kerja / mekanisme mesin / anatomi kamera | `code-anatomy` | `Anatomy` (SVG+WebGL) / `Three.js` / `img2threejs` | Presisi 100%, bisa di-*explode* dan diputar tanpa artefak |
-| Teks kinetik, angka, tabel perbandingan, UI kamera/HUD | `code-remotion` / `code-hyperframes` | `Remotion` + `Zod` + `GSAP` / `HyperFrames` | Teks tajam anti-meleleh, sinkron ke `words.json` |
-| Peta, grafik data, kurva eksposur/histogram/matematika | `code-data` / `code-manim` | `D3.js` / `ManimGX` (GPU) / `Lemo-Opuscar` | Data akurat 100%, animasi halus 60 fps |
+| Diagram cara kerja / mekanisme mesin / bedah produk 3D | `code-anatomy` | `Anatomy` (SVG+WebGL) / `Three.js` / `img2threejs` | Presisi 100%, bisa di-*explode* dan diputar tanpa artefak |
+| Teks kinetik, angka, tabel perbandingan, UI/HUD | `code-remotion` / `code-hyperframes` | `Remotion` + `Zod` + `GSAP` / `HyperFrames` | Teks tajam anti-meleleh, sinkron ke `words.json` |
+| Peta, grafik data, kurva sains/matematika/finansial | `code-data` / `code-manim` | `D3.js` / `ManimGX` (GPU) / `Lemo-Opuscar` | Data akurat 100%, animasi halus 60 fps |
 | Explainer cepat bergaya kolase/jurnalisme/kartun panggung | `code-explainer` | `Bang Motion` / `Lemo-Opuscar` (99 gaya) | 1 file deterministik, anti-PPT, cepat dirender |
-| Visual fotorealis, ekspresi wajah, lensa makro dramatis, suasana film | `ai-i2v` | Agent 08 (Imagen / Flux / GPT Image) → Agent 09 (Kling / Veo / Sora) | Tekstur sinematik organik yang sulit dibuat manual |
+| Visual fotorealis, ekspresi manusia, close-up makro dramatis, suasana film | `ai-i2v` | Agent 08 (Imagen / Flux / GPT Image) → Agent 09 (Kling / Veo / Sora) | Tekstur sinematik organik yang sulit dibuat manual |
 | Hybrid Overlay (Footage AI + Anotasi/HUD/Subtitle Kode) | `hybrid` | Klip `ai-i2v` sebagai layer bawah + HUD/caption `Remotion`/`HyperFrames` | Terbaik dari kedua dunia: sinematik + informatif |
 
 ---

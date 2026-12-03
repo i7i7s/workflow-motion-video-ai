@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1117"/>
+      <stop offset="100%" stop-color="#171C26"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="36" y1="36" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FF6B3D"/>
+    </linearGradient>
+    <linearGradient id="play" x1="104" y1="88" x2="176" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <rect x="6" y="6" width="244" height="244" rx="50" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+  <!-- Outer motion orbit ring -->
+  <circle cx="128" cy="128" r="84" stroke="url(#ring)" stroke-width="6" stroke-dasharray="110 22" stroke-linecap="round"/>
+  <!-- 12 agent nodes around the orbit -->
+  <g fill="#38BDF8">
+    <circle cx="128" cy="44" r="4.5" fill="#FF6B3D"/>
+    <circle cx="170" cy="55.3" r="3.5" fill="#FB923C"/>
+    <circle cx="200.7" cy="86" r="3.5" fill="#F472B6"/>
+    <circle cx="212" cy="128" r="4.5" fill="#A78BFA"/>
+    <circle cx="200.7" cy="170" r="3.5" fill="#818CF8"/>
+    <circle cx="170" cy="200.7" r="3.5" fill="#60A5FA"/>
+    <circle cx="128" cy="212" r="4.5" fill="#38BDF8"/>
+    <circle cx="86" cy="200.7" r="3.5" fill="#2DD4BF"/>
+    <circle cx="55.3" cy="170" r="3.5" fill="#34D399"/>
+    <circle cx="44" cy="128" r="4.5" fill="#FBBF24"/>
+    <circle cx="55.3" cy="86" r="3.5" fill="#FB923C"/>
+    <circle cx="86" cy="55.3" r="3.5" fill="#FF6B3D"/>
+  </g>
+  <!-- Inner frame reticle -->
+  <circle cx="128" cy="128" r="54" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <!-- Play / Motion prism mark -->
+  <path d="M108 94.5C108 89.7 113.2 86.7 117.3 89.1L168.5 119.6C172.5 122 172.5 127.8 168.5 130.2L117.3 160.7C113.2 163.1 108 160.1 108 155.3V94.5Z" fill="url(#play)"/>
+  <!-- Keyframe diamond accent -->
+  <rect x="103" y="123" width="10" height="10" rx="2" transform="rotate(45 108 128)" fill="#FF6B3D"/>
+</svg>

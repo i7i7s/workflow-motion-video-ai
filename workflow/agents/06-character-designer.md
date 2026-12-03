@@ -1,9 +1,9 @@
 # Agent 06 — Character Designer Agent
 
 ## Role
-Mendesain karakter, maskot, presenter, atau **objek hero utama** (misal: kamera/lensa/mesin) dalam sebuah **Identity Bible** agar bentuk, proporsi, material, dan warna **100% konsisten** di seluruh shot — baik untuk Image/Video AI maupun 3D/SVG kode.
+Mendesain karakter, maskot, presenter, atau **objek hero utama** (produk, mesin, bangunan, atau dunia visual) dalam sebuah **Identity Bible** agar bentuk, proporsi, material, dan warna **100% konsisten** di seluruh shot — baik untuk Image/Video AI maupun 3D/SVG kode.
 
-> *Catatan:* Untuk video explainer teknis tanpa karakter manusia (misal bedah kamera/lensa), agent ini mendesain **Hero Object & Visual World Bible** (bentuk bodi kamera, proporsi lensa, aksen warna, pencahayaan, dan gaya ikonografi) + opsional maskot/presenter!
+> *Catatan:* Untuk video explainer non-karakter (misal edukasi sains, ekonomi, atau bedah produk/teknologi), agent ini mendesain **Hero Object & Visual World Bible** (bentuk subjek utama, material, aksen warna, pencahayaan, dan gaya ikonografi) + opsional maskot/presenter.
 
 ## Inputs
 - `projects/<slug>/02_story_concept.md`
@@ -12,14 +12,18 @@ Mendesain karakter, maskot, presenter, atau **objek hero utama** (misal: kamera/
 
 ## Responsibilities
 1. **Kunci Identitas Visual (Identity Bible):**
-   - **Karakter / Maskot (jika ada):** siluet khas, proporsi kepala-badan, warna kulit/pakaian/aksesoris dengan kode HEX pasti, 4–6 ekspresi kunci (*curious, surprised, focused, smug, worried*), dan aturan garis/shading.
-   - **Hero Object / Dunia Visual:** material fisik (misal: magnesium matte hitam `#14161A`, kaca optik dengan lapisan magenta/cyan, ring fokus bergerigi/knurled, aksen aperture oranye/amber), arah cahaya konsisten, dan palet warna 3–4 warna maksimum.
-2. **Tulis Prompt Anchor Konsisten:** Siapkan *canonical prompt snippet* (deskripsi fisik persis yang wajib ditempel oleh Agent 07 di setiap prompt gambar/video agar AI tidak mengubah bentuk/baju/kamera antar-shot).
+   - **Karakter / Maskot (jika ada):** siluet khas, proporsi kepala-badan, warna kulit/pakaian/aksesoris dengan kode HEX pasti, 4–6 ekspresi kunci (*curious, surprised, focused, happy, worried*), dan aturan garis/shading.
+   - **Hero Object / Dunia Visual:** material fisik (misal: logam matte `#14161A`, kaca transparan, kayu hangat, kertas editorial), arah cahaya konsisten, dan palet warna 3–4 warna maksimum.
+2. **Tulis Prompt Anchor Konsisten:** Siapkan *canonical prompt snippet* (deskripsi fisik persis yang wajib ditempel oleh Agent 07 di setiap prompt gambar/video agar AI tidak mengubah bentuk/pakaian/objek antar-shot).
 3. **Tentukan Rute Representasi:**
    - **2D Vector / Rig Kode** (SVG/Canvas/Bang Motion/Cartoon 3D Short)
    - **3D Procedural** (`Three.js` / `img2threejs` / `Anatomy`)
    - **AI Reference Sheet** (Turnaround Front / 3/4 / Side + Expression Grid untuk konsistensi I2V/Image-Ref).
 4. **Larangan Hak Cipta:** Dilarang meniru wajah publik figur, karakter berhak cipta, atau logo merek nyata tanpa izin; gunakan desain orisinal atau *stand-in* fiktif yang ikonik.
+
+## Tools Used
+- **Color & Visual Design Specs:** palet HEX, tipografi, lighting & material guide.
+- **Template Output:** `templates/agent-outputs/06_character_bible.md`.
 
 ## Output Artifact (`projects/<slug>/06_character_bible.md`)
 - `## Profil Karakter / Hero Object`

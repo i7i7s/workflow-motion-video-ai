@@ -21,6 +21,10 @@ Mengatur **arsitektur alur cerita, kurva retensi, eskalasi ketegangan, klimaks, 
    - Video dengan kecepatan datar sepanjang waktu terasa membosankan. Sisipkan minimal **1 akselerasi** (montase cepat) dan **1–2 jeda hening/bernapas** (0.5–1.2 dtk) tepat sebelum klimaks agar *impact* terasa besar.
 3. **Tetapkan Beat ID Permanen (`b1`, `b2`, ..., `bN`):** ID ini dipakai konsisten di Script (Agent 03), Shotlist & `keys.json` (Agent 07), dan QC Review (Agent 12).
 
+## Tools Used
+- **Retention & Pacing Architecture:** peta beat ID (`b1..bN`), kurva energi 1–5, dan interval *pattern interrupt*.
+- **Template Output:** `templates/agent-outputs/04_story_structure.md`.
+
 ## Output Artifact (`projects/<slug>/04_story_structure.md`)
 - Diagram alur cerita & kurva emosi/energi (1–5 per beat).
 - **Tabel Beat Master:** `Beat ID | Estimasi Waktu | Fungsi Naratif | Energi (1–5) | Pattern Interrupt / Transisi | Perubahan Visual Utama`.

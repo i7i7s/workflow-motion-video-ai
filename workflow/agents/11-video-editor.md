@@ -15,11 +15,11 @@ Merakit seluruh potongan visual (AI I2V + Code 2D/3D), menyusun transisi sinemat
    - Pastikan tidak ada 1 frame pun celah hitam (*black gap*) antar-shot.
    - Pastikan **Frame 0** langsung menampilkan visual utama/hook (dan export `out/poster.jpg` dari frame terbaik).
 2. **Transisi Bermakna (Anti-Template):**
-   - Gunakan *match-cut*, *J-cut/L-cut audio* (suara adegan berikut masuk 0.2–0.4 detik sebelum gambar berganti), *aperture/iris wipe*, atau *camera push-through*. Hindari menaruh cross-dissolve generik di setiap cut.
+   - Gunakan *match-cut*, *J-cut/L-cut audio* (suara adegan berikut masuk 0.2–0.4 detik sebelum gambar berganti), *geometric/mask wipe*, atau *camera push-through*. Hindari menaruh cross-dissolve generik di setiap cut.
 3. **Mixing 3 Lapis Audio (Target `-14 LUFS`):**
    - **Layer 1 — Voiceover (`vo_master.mp3`):** jernih, prioritas utama (0 dB reference).
    - **Layer 2 — BGM (`bgm.mp3`):** di-*ducking* otomatis (`-18 dB` hingga `-22 dB` di bawah VO saat bicara; boleh naik halus di jeda tanpa VO).
-   - **Layer 3 — SFX (`audio/sfx/` via Tone.js / Freesound CC0):** tepat jatuh di aksi visual (*shutter click*, *whoosh*, *pop*, *dial tick*, *impact*), level sekitar `-6 dB` hingga `-10 dB` agar memperkuat rasa fisik tanpa menenggelamkan suara.
+   - **Layer 3 — SFX (`audio/sfx/` via Tone.js / Freesound CC0):** tepat jatuh di aksi visual (*click*, *whoosh*, *pop*, *mechanical tick*, *impact*), level sekitar `-6 dB` hingga `-10 dB` agar memperkuat rasa fisik tanpa menenggelamkan suara.
    - Normalisasi akhir menggunakan FFmpeg `loudnorm=I=-14:TP=-1.5:LRA=11`.
 4. **Subtitle / Captions & Safe Area Ketat:**
    - Sinkronisasi per kata (*karaoke highlight* / *editorial pop*) langsung dari `audio/words.json`.
@@ -28,6 +28,12 @@ Merakit seluruh potongan visual (AI I2V + Code 2D/3D), menyusun transisi sinemat
 5. **Render & Ekspor:**
    - Render master `out/scene.mp4` (`H.264`, `yuv420p`, `-crf 16–18`, `-movflags +faststart`), `out/poster.jpg`, `out/subtitles.srt`, dan opsional `out/loop.webm` (VP8).
    - Pastikan Remotion/HyperFrames tidak menimpa audio dengan track hening (`-map 0:v:0 -map 1:a:0` jika mux via FFmpeg).
+
+## Tools Used
+- **Remotion (`npx remotion render`) / HyperFrames (`npx hyperframes render`)**: komposisi multi-track, animasi subtitle/HUD, render frame-accurate.
+- **FFmpeg & FFprobe**: muxing video+audio (`-map`), BGM ducking (`sidechaincompress` / `volume`), normalisasi loudness (`loudnorm=-14 LUFS`), encoding final (`libx264 -crf 16 -pix_fmt yuv420p -movflags +faststart`), ekstraksi thumbnail `poster.jpg`, dan ekspor `loop.webm`.
+- **Tone.js / Python `scipy`/`numpy`**: sintesis SFX deterministik yang terkunci ke frame/beat.
+- **Template Output:** `templates/agent-outputs/11_video_edit_manifest.md`.
 
 ## Output Artifacts
 - `projects/<slug>/out/scene.mp4`

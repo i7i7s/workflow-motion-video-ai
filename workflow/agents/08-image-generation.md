@@ -22,6 +22,11 @@ Menghasilkan seluruh aset gambar kunci (*model sheets, keyframes `K0..Kn`, envir
    - Untuk elemen cutout/overlay di atas animasi kode, hasilkan PNG dengan **alpha transparan asli** (atau lakukan *background removal* bersih, jangan sisakan pinggiran warna).
 4. **Cek Visual Setiap Gambar Sebelum Lanjut:** Inspeksi tiap PNG dengan mata/vision — tolak gambar dengan teks rusak, jari/geometri melengkung, atau palet menyimpang dari `06_character_bible.md` sebelum dikirim ke Agent 09!
 
+## Tools Used
+- **AI Image Providers (Model-Agnostic):** Gemini Imagen / Nano Banana, fal.ai Flux/Ideogram, OpenAI Image API, atau stok/foto asli berlisensi.
+- **Python `Pillow` / `npx hyperframes remove-background`:** crop, resize deterministik, dan cutout transparansi bersih.
+- **Template Output:** `templates/agent-outputs/08_asset_manifest.md` + `08_asset_manifest.json`.
+
 ## Output Artifacts
 - File gambar tersimpan rapi di `projects/<slug>/assets/images/` (penamaan deterministik: `ref_hero.png`, `s01_k0.png`, `s02_prop_lens.png`).
 - `projects/<slug>/08_asset_manifest.json` — mencatat `asset_id`, `path`, `shot_id`, `provider/source`, `prompt_or_url`, `license`, `resolution`, dan `status: approved`.

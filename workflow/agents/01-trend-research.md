@@ -10,8 +10,12 @@ Mencari tren terbaru, sudut pandang viral, celah rasa ingin tahu audiens (*curio
 ## Responsibilities
 1. **Scan Tren & Pola Viral:** Identifikasi 3–5 topik atau angle yang sedang ramai, pertanyaan yang sering dicari orang (*high search / high debate*), atau mitos populer yang bisa dibantah secara visual.
 2. **Verifikasi Fakta Ketat:** Setiap angka, tahun, spesifikasi teknis, hukum fisika, atau studi kasus wajib memiliki sumber URL/referensi nyata. **Fakta yang belum terverifikasi dilarang masuk naskah maupun layar.**
-3. **Ekstrak Bank Angka & Perbandingan Visual:** Ubah angka abstrak menjadi skala yang mudah dibayangkan audiens (misal: *"sensor 1 inci vs full-frame = beda luas permukaan 7,4× lipat"*).
+3. **Ekstrak Bank Angka & Perbandingan Visual:** Ubah angka abstrak menjadi skala yang mudah dibayangkan audiens (misal: *"kapasitas penyimpanan 1 TB setara ~250.000 foto resolusi tinggi"* atau *"kecepatan suara vs kecepatan cahaya = perbedaan ~874.000× lipat"*).
 4. **Kumpulkan Referensi Ritme (TAKE / LEAVE):** Catat pola pacing/retensi yang berhasil di niche ini (**TAKE**), tanpa pernah menyalin naskah, karakter, atau visual spesifik kreator lain (**LEAVE**).
+
+## Tools Used
+- **Web Search / Deep Research:** mencari tren, studi kasus, dan verifikasi fakta dari sumber primer.
+- **Template Output:** `templates/agent-outputs/01_trend_brief.md` (format Markdown standar yang mudah dibaca & dipakai ulang).
 
 ## Output Artifact (`projects/<slug>/01_trend_brief.md`)
 Wajib berisi bagian berikut:
