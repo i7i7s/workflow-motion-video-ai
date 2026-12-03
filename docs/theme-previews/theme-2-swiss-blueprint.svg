@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="746" viewBox="0 0 420 746" fill="none">
+  <rect width="420" height="746" rx="28" fill="#F6F4EE"/>
+  <!-- Safe Area Top Indicator -->
+  <rect x="24" y="24" width="372" height="62" rx="12" fill="#EAE6DC" fill-opacity="0.72"/>
+  <text x="42" y="50" fill="#FF5514" font-family="Consolas,monospace" font-size="12" font-weight="700" letter-spacing="2">THEME 02 // 9:16 PREVIEW</text>
+  <text x="42" y="72" fill="#5C626E" font-family="Inter,Arial" font-size="12">Teenage Engineering × Animagraffs</text>
+
+  <!-- Title inside Safe Box -->
+  <text x="32" y="138" fill="#14161A" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="25" font-weight="800">SWISS TECHNICAL CUTAWAY</text>
+  <text x="32" y="164" fill="#5C626E" font-family="Inter,Arial" font-size="13">f/1.2 vs f/1.8 · Penampang Optik</text>
+
+  <!-- Color Swatch Bar -->
+  <g transform="translate(32, 184)">
+    <rect x="0" y="0" width="34" height="16" rx="4" fill="#F6F4EE" stroke="#5C626E" stroke-opacity="0.4"/>
+    <rect x="42" y="0" width="34" height="16" rx="4" fill="#EAE6DC" stroke="#5C626E" stroke-opacity="0.4"/>
+    <rect x="84" y="0" width="34" height="16" rx="4" fill="#FF5514"/>
+    <rect x="126" y="0" width="34" height="16" rx="4" fill="#1E3A8A"/>
+    <rect x="168" y="0" width="34" height="16" rx="4" fill="#14161A"/>
+  </g>
+
+  <!-- Theme Visual Artwork -->
+  
+        <rect x="46" y="255" width="328" height="290" fill="#EAE6DC" stroke="#14161A" stroke-width="1.5"/>
+        <line x1="46" y1="400" x2="374" y2="400" stroke="#14161A" stroke-opacity="0.25" stroke-dasharray="6 4"/>
+        <path d="M 100 320 C 130 355 130 445 100 480 L 122 480 C 150 445 150 355 122 320 Z" fill="none" stroke="#14161A" stroke-width="2.5"/>
+        <path d="M 185 338 C 165 370 165 430 185 462 L 204 462 C 224 430 224 370 204 338 Z" fill="none" stroke="#1E3A8A" stroke-width="2.2"/>
+        <path d="M 260 355 L 260 445" stroke="#14161A" stroke-width="4" stroke-dasharray="14 8"/>
+        <polyline points="62,340 128,340 200,368 332,400" fill="none" stroke="#FF5514" stroke-width="3"/>
+        <polyline points="62,460 128,460 200,432 332,400" fill="none" stroke="#FF5514" stroke-width="3"/>
+        <rect x="332" y="355" width="12" height="90" fill="#14161A"/>
+        <text x="64" y="282" fill="#5C626E" font-family="Consolas,monospace" font-size="11">FIG 02 // SECTION A-A · SCALE 1:1</text>
+      
+
+  <!-- Safe Area Caption Pill (above TikTok/Reels bottom zone) -->
+  <rect x="32" y="566" width="300" height="44" rx="10" fill="#FF5514"/>
+  <text x="182" y="593" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI',Inter,Arial" font-size="13" font-weight="800">SAFE CAPTION ZONE (Y ≤ 1380px)</text>
+
+  <!-- Simulated Bottom Platform Safe Margin -->
+  <rect x="0" y="636" width="420" height="110" fill="#000000" fill-opacity="0.22"/>
+  <text x="210" y="694" text-anchor="middle" fill="#5C626E" font-family="Consolas,monospace" font-size="11">PLATFORM UI BUFFER (TIKTOK / REELS / SHORTS)</text>
+</svg>

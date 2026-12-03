@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="746" viewBox="0 0 420 746" fill="none">
+  <rect width="420" height="746" rx="28" fill="#0E1014"/>
+  <!-- Safe Area Top Indicator -->
+  <rect x="24" y="24" width="372" height="62" rx="12" fill="#181C24" fill-opacity="0.72"/>
+  <text x="42" y="50" fill="#FF6B1A" font-family="Consolas,monospace" font-size="12" font-weight="700" letter-spacing="2">THEME 05 // 9:16 PREVIEW</text>
+  <text x="42" y="72" fill="#8B95A5" font-family="Inter,Arial" font-size="12">Jordi Koalitic × 3Blue1Brown</text>
+
+  <!-- Title inside Safe Box -->
+  <text x="32" y="138" fill="#F1F5F9" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="25" font-weight="800">VIEWFINDER TACTILE HUD</text>
+  <text x="32" y="164" fill="#8B95A5" font-family="Inter,Arial" font-size="13">Dispersi Foton RGB & Kaca ED</text>
+
+  <!-- Color Swatch Bar -->
+  <g transform="translate(32, 184)">
+    <rect x="0" y="0" width="34" height="16" rx="4" fill="#0E1014" stroke="#8B95A5" stroke-opacity="0.4"/>
+    <rect x="42" y="0" width="34" height="16" rx="4" fill="#181C24" stroke="#8B95A5" stroke-opacity="0.4"/>
+    <rect x="84" y="0" width="34" height="16" rx="4" fill="#FF6B1A"/>
+    <rect x="126" y="0" width="34" height="16" rx="4" fill="#22D3EE"/>
+    <rect x="168" y="0" width="34" height="16" rx="4" fill="#F1F5F9"/>
+  </g>
+
+  <!-- Theme Visual Artwork -->
+  
+        <rect x="52" y="264" width="316" height="270" rx="10" fill="#181C24" stroke="#FFFFFF" stroke-opacity="0.16"/>
+        <path d="M 74 298 L 74 282 L 90 282 M 330 282 L 346 282 L 346 298 M 74 500 L 74 516 L 90 516 M 330 516 L 346 516 L 346 500" stroke="#FF6B1A" stroke-width="2" fill="none"/>
+        <rect x="168" y="356" width="84" height="84" stroke="#22C55E" stroke-width="2.5" fill="none"/>
+        <line x1="68" y1="398" x2="180" y2="398" stroke="#FFFFFF" stroke-width="3"/>
+        <line x1="180" y1="398" x2="342" y2="364" stroke="#FF6B1A" stroke-width="2.5"/>
+        <line x1="180" y1="398" x2="342" y2="398" stroke="#22C55E" stroke-width="2.5"/>
+        <line x1="180" y1="398" x2="342" y2="432" stroke="#22D3EE" stroke-width="2.5"/>
+        <text x="210" y="505" text-anchor="middle" fill="#22D3EE" font-family="Consolas,monospace" font-size="12">1/1000 · f/2.8 · ISO 100 · AF-C</text>
+      
+
+  <!-- Safe Area Caption Pill (above TikTok/Reels bottom zone) -->
+  <rect x="32" y="566" width="300" height="44" rx="10" fill="#FF6B1A"/>
+  <text x="182" y="593" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI',Inter,Arial" font-size="13" font-weight="800">SAFE CAPTION ZONE (Y ≤ 1380px)</text>
+
+  <!-- Simulated Bottom Platform Safe Margin -->
+  <rect x="0" y="636" width="420" height="110" fill="#000000" fill-opacity="0.22"/>
+  <text x="210" y="694" text-anchor="middle" fill="#8B95A5" font-family="Consolas,monospace" font-size="11">PLATFORM UI BUFFER (TIKTOK / REELS / SHORTS)</text>
+</svg>

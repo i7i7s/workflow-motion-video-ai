@@ -1,0 +1,59 @@
+{
+  "themeId": "bukaan-optical-lab-fusion",
+  "name": "BUKAAN Optical Lab Fusion",
+  "status": "ACTIVE_SIGNATURE",
+  "selectedBy": "Creative Director Synthesis (Fused from Lemo-Opuscar 99-Style Library)",
+  "sourceStylesFused": [
+    {
+      "lemoStyle": "teardown",
+      "contribution": "Dark obsidian seamless studio, staggered hierarchical layer separation, world-anchored 3D->2D leader lines, soft contact lighting, perspective dimension readout"
+    },
+    {
+      "lemoStyle": "glass-product",
+      "contribution": "Sweeping studio strip-light specular reflections, high-clarity physical glass with clearcoat/iridescence, controlled ease-out float into fast ease-in magnetic snap lock, frosted glass caption pill"
+    },
+    {
+      "lemoStyle": "precise-mechanism",
+      "contribution": "Functional color-coded subsystem clarity (Orange = active hero/XA glass/aperture, Cyan = optical ray/Super ED, Emerald = ED glass/AF lock, Silver = precision rails), one focal label at a time"
+    },
+    {
+      "lemoStyle": "hardcore-info",
+      "contribution": "Draw-on plotter-style leader lines, crisp technical mono units, directional light path flooding from entry glass to sensor target"
+    }
+  ],
+  "canvas": {
+    "defaultFormat": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "safeAreaProfile": "universal"
+  },
+  "palette": {
+    "bgCenter": "#181C26",
+    "bgEdge": "#07090D",
+    "surfaceGlass": "rgba(13, 16, 24, 0.82)",
+    "textPrimary": "#F8FAFC",
+    "textMuted": "#94A3B8",
+    "accentPrimary": "#FF6B1A",
+    "accentGlow": "#FFA52B",
+    "opticCyan": "#38BDF8",
+    "opticEmerald": "#34D399",
+    "metalSilver": "#CBD5E1"
+  },
+  "typography": {
+    "display": "'Segoe UI', 'Space Grotesk', Inter, system-ui, sans-serif",
+    "mono": "Consolas, 'JetBrains Mono', monospace",
+    "captionStyle": "Word-highlighted frosted obsidian pill safely inside Y: 1180..1340px"
+  },
+  "cameraAndMotion": {
+    "fps": 60,
+    "cameraPath": "Continuous C1-smooth orbital dolly + dynamic FOV rack + micro breathing",
+    "separation": "Bayonet unlock twist -> barrel peel -> mass-weighted staggered cascade with spring overshoot",
+    "reassembly": "Bottom-up rapid magnetic snap lock + 2-frame camera recoil settle",
+    "audioBridge": "J-cut anticipation whoosh + L-cut glass resonance + ElevenLabs storytelling VO at -14 LUFS"
+  },
+  "nicheAdaptability": {
+    "generalPurpose": true,
+    "note": "Swap only 3D/2D subject geometry and subsystem labels to apply this exact high-retention fusion look to cameras, smartphones, audio gear, automotive, AI hardware, finance, or science explainers."
+  }
+}

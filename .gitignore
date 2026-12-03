@@ -1,4 +1,4 @@
-# === Secrets & Local Environment ===
+# === Secrets & Local Environment (NEVER commit!) ===
 .env
 .env.*
 !.env.example
@@ -10,11 +10,14 @@ __pycache__/
 *.pyc
 package-lock.json
 
-# === Personal Channels, Episodes & Media Outputs (NEVER push to GitHub) ===
+# === Personal Channels, Episodes & Media Renders (Strictly Local) ===
 projects/
 assets/
 out/
 renders/
+build/
+outputs/*
+!outputs/README.md
 *.mp4
 *.mov
 *.webm
@@ -24,16 +27,20 @@ renders/
 *.m4a
 *.ogg
 
-# === Third-Party Cloned Toolkits (installed via scripts/setup.ps1 or setup.sh from tools/manifest.json) ===
+# === Third-Party Cloned Toolkits (re-installed cleanly via scripts/setup.ps1 or setup.sh) ===
 tools/*
 !tools/manifest.json
 !tools/neon-render-loop/
 !tools/neon-render-loop/**
 
-# === Third-Party Copied Skills (re-populated by setup scripts) ===
+# === Third-Party Copied Skills (keep custom core studio skills tracked!) ===
 .agents/skills/*
 !.agents/skills/neon-render-loop/
 !.agents/skills/neon-render-loop/**
+!.agents/skills/storytelling-craft/
+!.agents/skills/storytelling-craft/**
+!.agents/skills/cinematography-transitions/
+!.agents/skills/cinematography-transitions/**
 
 # === OS / Editor Junk ===
 .DS_Store

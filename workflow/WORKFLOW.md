@@ -47,11 +47,18 @@ flowchart TD
     A09 --> A11["11. Video Editor Agent\n(Compose + BGM Duck + SFX + Subtitles)"]
     A10 --> A11
 
-    A11 --> A12["12. Quality Control Agent\n(Stills → Sheet → 10fps Watch → Verdict)"]
+    A11 --> A12["12. Quality Control Agent\n(Automated QC + Safe Area + Contact Sheet)"]
     A12 -->|"FIX (max 3 rounds)"| A07
     A12 -->|"FIX Audio/Edit"| A11
-    A12 -->|"SHIP"| OUT["FINAL DELIVERY\nscene.mp4 + poster.jpg + .srt + review.md"]
+    A12 -->|"SHIP"| A13["13. Social Distribution Pack\n(TikTok · Reels · Shorts Captions + Hashtags)"]
+    A13 --> OUT["FINAL DELIVERY\n9:16 60fps MP4 + poster.jpg + .srt + social-pack.md"]
 ```
+
+### Skill Inti Wajib (Storytelling & Cinematography)
+- **Storytelling & Copywriting (Agents 02–05 & 13):** Muat [`.agents/skills/storytelling-craft/SKILL.md`](../.agents/skills/storytelling-craft/SKILL.md) (ABT, PSP, Open Loop, ritme lisan, Zero-Dash Rule tanpa `—`/`–`).
+- **Cinematography & Videographer Transitions (Agents 07, 09, 11):** Muat [`.agents/skills/cinematography-transitions/SKILL.md`](../.agents/skills/cinematography-transitions/SKILL.md) (kamera spline kontinu, dynamic FOV rack, staggered spring physics, match cut, J-cut/L-cut).
+- **Optional Reference Image Drop:** Taruh gambar referensi di `projects/<slug>/references/` lalu jalankan `npm run ref:brief -- --project projects/<slug>`.
+- **Local GPU Rendering (Zero Prompt):** Jalankan `npm run render:local` (`scripts/local_render.mjs`) untuk NVENC `h264_nvenc` + `-14 LUFS` + `qc_video.mjs` otomatis.
 
 ---
 

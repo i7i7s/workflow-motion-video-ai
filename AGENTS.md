@@ -1,53 +1,51 @@
-# Universal AI Motion & Video Production Workflow (`AGENTS.md`)
+# Universal AI Motion & Social Video Studio Workflow (`AGENTS.md`)
 
-> Single source of truth for **all** AI coding agents: **Claude Code**, **OpenAI Codex / GPT**, **Gemini CLI / Gemini 4 Neon**, **Antigravity**, **Cursor**, **Windsurf**, and **OpenCode**.
+> Single source of truth for **all** AI coding agents: **Claude Code**, **OpenAI Codex / GPT**, **Gemini 4 Neon / Gemini CLI**, **Antigravity**, **Cursor**, **Windsurf**, and **OpenCode**. General-purpose architecture adaptable to any niche (education, tech, cameras, business, science, lifestyle, entertainment).
 
-## 1. Mission & Core Philosophy
-This repository is a **model-agnostic, 12-agent hybrid AI video production framework**. It combines:
-1. **Narrative & Retention Engineering** (Trend Research → Story Idea → Hook → Structure → Script).
-2. **Audio-First Heartbeat** (**ElevenLabs** `convert_with_timestamps` produces exact word-level timings `words.json` *before* animation timing is locked).
-3. **Hybrid Visual Production**:
-   - **Code-Driven Motion & 3D** (`Remotion`, `HyperFrames`, `Three.js`, `GSAP`, `ManimGX`, `Anatomy`, `Lemo-Opuscar`, `Bang Motion`) for crisp typography, diagrams, UI, charts, maps, 3D mechanisms, and frame-exact motion.
-   - **Generative AI Media** (Image Gen + Image-to-Video) for photorealistic B-roll, characters, and organic textures.
-4. **Closed-Loop Self-Review QC** (`Stills → Contact Sheet → 10 FPS Video Watch → Retime in keys.json → Cap 3 Rounds → SHIP`).
+## 1. Core Pillars
+1. **Storytelling-First Narrative Engineering** (`.agents/skills/storytelling-craft/SKILL.md`): ABT (And / But / Therefore), PSP (Pattern / Story / Payoff), Open Loops, 1.5s visual hooks, spoken rhythm, and **strict Zero-Dash human copywriting** (no em-dashes `—`, en-dashes `–`, or AI-slop clichés).
+2. **Videographer Cinematography & Seamless Transitions** (`.agents/skills/cinematography-transitions/SKILL.md`): Continuous monotone-cubic orbital cameras, dynamic FOV racks, hierarchical staggered spring physics, speed ramping, match cuts, Z-depth push-throughs, coupled mechanical physics, and J-cut / L-cut audio bridges.
+3. **Audio-First Heartbeat**: Official **ElevenLabs** (`scripts/elevenlabs_tts.mjs` / `scripts/elevenlabs_vo.py`) or free `edge-tts` generates narration + exact word-level `words.json` *before* scene beats and captions are locked.
+4. **Local GPU-First 9:16 Rendering**: Zero-prompt local rendering via `scripts/local_render.mjs` with NVIDIA **NVENC (`h264_nvenc`)** hardware acceleration, `1080 × 1920` (9:16) @ 60 FPS / 30 FPS defaults, and guaranteed **Universal TikTok / Instagram Reels / YouTube Shorts Safe Areas** (`scripts/safe-areas.mjs`).
+5. **Closed-Loop QC + Ready-to-Post Social Distribution**: Automated FFmpeg/FFprobe QC (`scripts/qc_video.mjs` checking resolution, FPS, `-14 LUFS`, `0` black frames) + Stills & 1 FPS Contact Sheet visual verification + ready-to-paste zero-dash captions & hashtags (`scripts/generate_social_pack.mjs`).
 
 ## 2. Canonical Directory Map
-- `workflow/WORKFLOW.md` — Master orchestration DAG, hybrid routing matrix, and handoff contracts.
-- `workflow/agents/01..12-*.md` — Role specifications, inputs, outputs, and quality gates for all 12 AI agents.
-- `workflow/schemas/` — JSON Schemas (`episode-state.schema.json`, `keys.schema.json`, `shotlist.schema.json`).
-- `scripts/elevenlabs_vo.py` — ElevenLabs TTS with word-level timestamps & `.srt` export (`--draft` falls back to free `edge-tts`).
-- `tools/neon-render-loop/` — Frame-accurate `key-helper.ts` (easing + volume-preserving squash), `review_prompt.md`, and `watch_loop.py` (FFmpeg contact sheet, 10fps/20fps review).
-- `tools/manifest.json` + `scripts/setup.ps1` / `scripts/setup.sh` — Reproducible installer for all optional open-source video/3D skills and libraries.
-- `templates/episode-starter/` — Clean scaffold copied into `projects/<slug>/` for every new episode (gitignored).
+- `workflow/WORKFLOW.md` — Master orchestration DAG, hybrid engine routing, and handoff contracts.
+- `workflow/agents/01..13-*.md` — General-purpose role specs, tools, and quality gates (12 production agents + Agent 13 Social Distribution Pack).
+- `.agents/skills/storytelling-craft/SKILL.md` — Professional retention storytelling & zero-dash human copywriting skill.
+- `.agents/skills/cinematography-transitions/SKILL.md` — Professional videographer camera motion, spring physics & seamless transitions skill.
+- `.agents/skills/neon-render-loop/SKILL.md` — Self-reviewing animation render loop.
+- `workflow/guides/` — ElevenLabs voice direction, 9:16 Social Safe Areas, and Optional Reference Image workflow.
+- `config/themes/` — Reusable theme templates (`bukaan-signature-fusion.json` fused from Lemo-Opuscar + `top5-themes.json`).
+- `scripts/` — `local_render.mjs` (GPU NVENC), `qc_video.mjs`, `elevenlabs_tts.mjs` (official JS SDK), `elevenlabs_vo.py`, `generate_social_pack.mjs`, `reference_brief.mjs`, `safe-areas.mjs`, `build_brand_and_previews.mjs`.
+- `templates/agent-outputs/` — Reusable, human-readable Markdown templates for every agent stage.
+- `brand/bukaan/` — Complete production logo/icon/banner brand asset kit (SVG, high-res transparent PNG, ICO, social banners).
+- `CREDITS.md` — Complete attribution, SPDX licenses, and open-source vs. paid API guide.
 
-## 3. The 12-Agent Pipeline (Optimal Execution Order)
-Read `workflow/WORKFLOW.md` and load ONLY the active agent file(s) from `workflow/agents/` to keep context tight:
+## 3. The 13-Agent Pipeline (Optimal Execution Order)
 
-| # | Agent | File | Primary Output Artifact |
+| # | Agent | Spec File | Primary Output |
 |---|---|---|---|
 | 01 | Trend Research Agent | `workflow/agents/01-trend-research.md` | `01_trend_brief.md` |
-| 02 | Story Idea Agent | `workflow/agents/02-story-idea.md` | `02_story_concept.md` |
-| 03 | Hook Generator Agent | `workflow/agents/04-hook-generator.md` | `03_hooks.md` |
-| 04 | Story Structure Agent | `workflow/agents/05-story-structure.md` | `04_story_structure.md` |
-| 05 | Script Writer Agent | `workflow/agents/03-script-writer.md` | `05_script.md` |
+| 02 | Story Idea Agent *(loads `storytelling-craft`)* | `workflow/agents/02-story-idea.md` | `02_story_concept.md` |
+| 03 | Hook Generator Agent *(loads `storytelling-craft`)* | `workflow/agents/04-hook-generator.md` | `03_hooks.md` |
+| 04 | Story Structure Agent *(loads `storytelling-craft`)* | `workflow/agents/05-story-structure.md` | `04_story_structure.md` |
+| 05 | Script Writer Agent *(Zero-Dash Rule)* | `workflow/agents/03-script-writer.md` | `05_script.md` |
 | 06 | Voice Over Agent *(runs early!)* | `workflow/agents/10-voice-over-elevenlabs.md` | `audio/vo_master.mp3`, `audio/words.json`, `audio/subtitles.srt` |
-| 07 | Character Designer Agent *(parallel w/ VO)* | `workflow/agents/06-character-designer.md` | `06_character_bible.md` |
-| 08 | Visual Prompt Engineer Agent | `workflow/agents/07-visual-prompt-engineer.md` | `07_shotlist_prompts.json`, `keys.json` |
+| 07 | Character & Asset Designer *(parallel w/ VO)* | `workflow/agents/06-character-designer.md` | `06_character_bible.md` |
+| 08 | Visual Prompt & Shot Engineer *(optional `references/`)* | `workflow/agents/07-visual-prompt-engineer.md` | `07_shotlist_prompts.json`, `keys.json` |
 | 09 | Image Generation Agent | `workflow/agents/08-image-generation.md` | `assets/images/`, `08_asset_manifest.json` |
-| 10 | Video Generation Agent *(AI I2V + Code 2D/3D)* | `workflow/agents/09-video-generation.md` | `shots/`, `src/` |
-| 11 | Video Editor Agent | `workflow/agents/11-video-editor.md` | `out/scene.mp4`, `out/poster.jpg`, `out/subtitles.srt` |
-| 12 | Quality Control Agent | `workflow/agents/12-quality-control.md` | `out/review.md` (`SHIP` or `FIX`), `out/sheet.png` |
+| 10 | Video & 3D Motion Agent *(loads `cinematography-transitions`)* | `workflow/agents/09-video-generation.md` | `shots/`, `src/` |
+| 11 | Local Video Editor & GPU Renderer | `workflow/agents/11-video-editor.md` | `out/*.mp4` (9:16 NVENC), `out/poster.jpg`, `out/sheet.png` |
+| 12 | Quality Control Agent | `workflow/agents/12-quality-control.md` | `out/qc-report.md`, `out/review.md` (`SHIP` or `FIX`) |
+| 13 | Social Publishing Pack Agent *(Zero-Dash Copy)* | `workflow/agents/13-social-distribution.md` | `outputs/social/<slug>-social-pack.md` (TikTok / Reels / Shorts captions + hashtags) |
 
-## 4. Non-Negotiable Production Laws (All Models)
-1. **Stateless Disk Handoffs:** Every agent reads its upstream file(s) from `projects/<slug>/` and updates `episode-state.json`. Never rely on chat memory across stages.
-2. **Audio Clock Before Final Animation:** Lock `vo_master.mp3` + `words.json` before finalizing scene timing so every cut, subtitle, and beat hits exact spoken milliseconds.
-3. **100% Deterministic Rendering:** No CSS transitions/animations, no `Date.now()`, no unseeded `Math.random()`, no `setTimeout`/`setInterval`, and no React Three Fiber `useFrame()` inside `<ThreeCanvas>`. Drive everything from `useCurrentFrame()` / `tl.time()` and seeded PRNG (`random('seed')`).
-4. **Separate Timing (`keys.json`) & Copy (`Zod Schema`) from Code:** Fix timing by editing frame numbers in `keys.json` — never rewrite component logic for a 4-frame shift.
-5. **Anti-PPT & Frame-0 Rule:** Never fade-from-black on Frame 0 (Frame 0 is your social thumbnail). Never stack static `<section>` text fades; move the camera, morph objects, or animate real mechanisms.
-6. **Organic Physics:** Assign an easing curve per keyframe (`in`, `out`, `inOut`, `back`) and use volume-preserving squash & stretch on contact frames (`tools/neon-render-loop/key-helper.ts`).
-7. **Three-Layer Audio Mix:** Voiceover + BGM (ducked under speech) + beat-aligned SFX, normalized to `-14 LUFS`.
-8. **Mandatory Visual QC (Capped at 3 Rounds):** Always inspect stills + 1 fps contact sheet before full video review; review rendered MP4 at **10 fps** (never 1 fps!) and retimed single-beat slices at **20 fps**; end strictly in `SHIP` or `FIX <beat_ids>`.
-
-## 5. Repo Hygiene & Privacy Boundary
-- Keep personal brand kits, raw footage, API keys (`.env`), and active episode folders (`projects/`, `assets/`) **strictly local** (enforced by `.gitignore`).
-- Commit only reusable workflow definitions, schemas, scripts, skills, and documentation to GitHub.
+## 4. Non-Negotiable Production Laws (All AI Models)
+1. **Story First, Zero AI Slop:** Every video needs a clear ABT / PSP / Open-Loop narrative spine. Never use `—`, `–`, or ` - ` dashes in scripts, captions, hooks, or social titles.
+2. **Fluid Videographer Motion (No Stiff Lockstep):** Never animate assemblies with one shared linear scalar or freeze the camera between beats. Use continuous monotone-cubic camera paths, dynamic FOV racks, staggered mass-weighted spring cascades, coupled physics, and J-cut / L-cut audio bridges.
+3. **Audio Clock Before Animation Lock:** Lock VO + `words.json` first so visual beats and word-highlighted captions hit exact spoken milliseconds.
+4. **100% Deterministic Rendering:** Zero CSS transitions, zero `Date.now()`, zero unseeded `Math.random()`, zero R3F `useFrame()` inside `<ThreeCanvas>`. Drive everything from `useCurrentFrame()` and seeded PRNG.
+5. **9:16 Safe Area Discipline:** Default social export is `1080 × 1920` (9:16, 60 FPS or 30 FPS). Keep all text, callouts, logos, and captions strictly inside the **Universal Safe Zone** (`X: 72..900 px`, `Y: 260..1380 px`) so TikTok, Instagram Reels, and YouTube Shorts UI overlays never obscure content.
+6. **Local Render Starts Immediately:** Local PC rendering (`npm run render:local`) executes immediately with no extra approval dialogs. External actions (paid API charges or publishing to live social accounts) require explicit user approval.
+7. **Mandatory Automated + Visual QC:** Verify `ffprobe`, `-14 LUFS`, `0` black frames, Frame 0 thumbnail, 1 FPS contact sheet, and Safe-Area proof before declaring `SHIP`.
+8. **Privacy & Repo Hygiene:** Keep `.env`, API keys, personal episodes (`projects/`, `outputs/`, local channel folders), and large media renders strictly local (enforced by `.gitignore`).

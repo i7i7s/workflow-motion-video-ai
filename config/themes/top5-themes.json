@@ -1,0 +1,157 @@
+{
+  "activeTheme": null,
+  "selectionStatus": "PENDING_USER_CHOICE",
+  "note": "Do NOT auto-lock a channel theme. User selects one primary theme (or a 70/20/10 mix) after reviewing docs/RESEARCH_TOP5_THEMES.md and the visual preview cards.",
+  "themes": [
+    {
+      "id": "dark-optical-teardown",
+      "rank": 1,
+      "name": "Dark Optical Studio Teardown (Apple × Branch Education)",
+      "tagline": "Presisi gelap sinematik dengan 3D PBR, kaca optik berkilau, dan garis callout teknis.",
+      "visualReferences": [
+        { "label": "Apple Product Reveal & Mac/iPhone Internal Films", "url": "https://www.youtube.com/@Apple" },
+        { "label": "Branch Education — 3D Hardware & CMOS Sensor Breakdowns", "url": "https://www.youtube.com/@BranchEducation" },
+        { "label": "Lemo-Opuscar `teardown` & `glass-product` Styles", "url": "https://lemomo-ai.github.io/lemo-opuscar/" }
+      ],
+      "palette": {
+        "background": "#0B0D12",
+        "surface": "#151923",
+        "primaryText": "#F8FAFC",
+        "mutedText": "#94A3B8",
+        "accent": "#FF6B1A",
+        "secondaryAccent": "#38BDF8"
+      },
+      "typography": {
+        "display": "Space Grotesk / Inter Tight Bold",
+        "body": "Inter Regular",
+        "mono": "JetBrains Mono (telemetry, specs, f-stop, mm)"
+      },
+      "motionStyle": "Hierarchical spring-damped exploded assemblies, continuous Catmull-Rom orbital camera, optical ray refraction & specular light sweeps.",
+      "transitions": "Match-cut Z-depth push-through into glass elements, iris-blade mechanical wipe, magnetic snap reassembly.",
+      "cameraExample": "Bongkar 17 elemen lensa Sony 70-200mm GM II: lens hood berputar lepas, barrel membelah halus, elemen XA & Super ED meluncur bertahap, cahaya membelok lewat aperture 11 bilah ke sensor.",
+      "tools": ["Remotion", "Three.js / R3F", "Blender 5.3", "FFmpeg NVENC", "Lemo-Opuscar (`teardown`)"],
+      "pros": ["Nilai produksi paling mahal & thumb-stopping di layar OLED HP", "Sangat cocok dengan logo oranye BUKAAN", "Membuat optik & mekanika internal yang tak bisa difilmkan jadi nyata"],
+      "cons": ["Waktu modeling/coding 3D lebih tinggi dibanding 2D", "Perlu pencahayaan rim-light & glass shader yang teliti agar tidak terlihat gelap/datar"]
+    },
+    {
+      "id": "editorial-line-blueprint",
+      "rank": 2,
+      "name": "Swiss Technical Cutaway & Blueprint (Teenage Engineering × Animagraffs)",
+      "tagline": "Kertas hangat terang bergaya manual teknik modern dengan garis tinta presisi & 1 aksen cahaya oranye.",
+      "visualReferences": [
+        { "label": "Animagraffs — Exploded Technical Infographics", "url": "https://animagraffs.com/" },
+        { "label": "Teenage Engineering Industrial Manuals & Product UI", "url": "https://teenage.engineering/" },
+        { "label": "Lemo-Opuscar `hardcore-info` & `blueprint` Styles", "url": "https://lemomo-ai.github.io/lemo-opuscar/" }
+      ],
+      "palette": {
+        "background": "#F6F4EE",
+        "surface": "#EAE6DC",
+        "primaryText": "#14161A",
+        "mutedText": "#5C626E",
+        "accent": "#FF5514",
+        "secondaryAccent": "#1E3A8A"
+      },
+      "typography": {
+        "display": "Neue Haas Grotesk / Inter Bold",
+        "body": "IBM Plex Sans",
+        "mono": "IBM Plex Mono (dimension callouts & tolerances)"
+      },
+      "motionStyle": "3-tier ink line drawing reveal, 45-degree technical hatching, crisp spring-snap callout ticks, diagram-first precision.",
+      "transitions": "Paper blueprint slide-pan, orthographic cross-section wipe, geometric grid snap.",
+      "cameraExample": "Kenapa Lensa 50mm f/1.2 Jauh Lebih Besar & Mahal dari f/1.8? — diagram penampang kertas putih dengan garis jalur cahaya oranye membandingkan diameter bukaan & lingkaran cahaya secara matematis.",
+      "tools": ["Remotion SVG + Three.js Wireframe/Toon", "HyperFrames", "GSAP", "ManimGX", "Lemo-Opuscar (`hardcore-info`)"],
+      "pros": ["Kontras baca paling tinggi di layar HP terang/outdoor", "Sangat kontras & standout di feed TikTok/Reels yang mayoritas gelap", "Produksi cepat & sangat konsisten sebagai template"],
+      "cons": ["Kurang dramatis untuk konten pamer fisik produk mewah jika tanpa 3D shading", "Butuh disiplin grid tipografi agar tidak terasa seperti buku teks kaku"]
+    },
+    {
+      "id": "color-coded-mechanism",
+      "rank": 3,
+      "name": "Color-Coded Kinetic Mechanism (Cleo Abram × Kurzgesagt-Lite 3D)",
+      "tagline": "Visual mekanisme matte modern dengan kode warna fungsional per subsistem untuk pemahaman instan.",
+      "visualReferences": [
+        { "label": "Cleo Abram — Fast-Paced Tech & Science Short Explainers", "url": "https://www.youtube.com/@CleoAbram" },
+        { "label": "Veritasium & 3Blue1Brown Optical Physics Explanations", "url": "https://www.youtube.com/@veritasium" },
+        { "label": "Lemo-Opuscar `precise-mechanism` Style", "url": "https://lemomo-ai.github.io/lemo-opuscar/" }
+      ],
+      "palette": {
+        "background": "#F3F0EA",
+        "surface": "#E5E0D6",
+        "primaryText": "#18181B",
+        "mutedText": "#64748B",
+        "accent": "#F95725",
+        "secondaryAccent": "#EAB308"
+      },
+      "typography": {
+        "display": "Plus Jakarta Sans ExtraBold",
+        "body": "Plus Jakarta Sans Medium",
+        "mono": "Space Mono"
+      },
+      "motionStyle": "Tactile matte 3D clay/anodized parts where color = function (Yellow = Light/Energy, Sage = Glass/Optics, Violet = AF Motors/Control, Orange = Active Focus).",
+      "transitions": "Color-block morphing, kinetic zoom-into-subsystem, synchronized pop-in labels.",
+      "cameraExample": "Cara Kerja Rolling Shutter vs Global Shutter — balok cahaya kuning memindai sensor per baris (hijau) vs serentak (oranye) sehingga audiens awam paham dalam 15 detik.",
+      "tools": ["Remotion + Three.js", "HyperFrames + GSAP", "Lottie", "Lemo-Opuscar (`precise-mechanism`)"],
+      "pros": ["Paling ramah bagi pemula & audiens luas (retensi tinggi di TikTok/Reels)", "Kode warna mempermudah penjelasan hubungan sebab-akibat", "Fleksibel dipakai untuk niche teknologi/bisnis lain di luar kamera"],
+      "cons": ["Tampilan kurang 'pro gearhead' jika warna terlalu ceria", "Perlu aturan kode warna yang konsisten lintas episode"]
+    },
+    {
+      "id": "editorial-mixed-media",
+      "rank": 4,
+      "name": "Editorial Documentary & Mixed-Media Collage (Johnny Harris × Vox)",
+      "tagline": "Kolase foto arsip nyata, tekstur kertas & film grain, peta gerak, dan animasi vektor 2.5D penuh cerita.",
+      "visualReferences": [
+        { "label": "Johnny Harris — Cartographic & Mixed-Media Visual Essays", "url": "https://www.youtube.com/@johnnyharris" },
+        { "label": "Vox Explainers — Editorial Motion Journalism", "url": "https://www.youtube.com/@Vox" },
+        { "label": "Bang Motion (`Jurnalisme Visual`) & Lemo-Opuscar (`visual-investigation`)", "url": "https://github.com/bangtutorial/bang-motion" }
+      ],
+      "palette": {
+        "background": "#161412",
+        "surface": "#EFE9DC",
+        "primaryText": "#F7F3EA",
+        "mutedText": "#B4AA99",
+        "accent": "#E85D26",
+        "secondaryAccent": "#D4A359"
+      },
+      "typography": {
+        "display": "Instrument Serif / Playfair Display Bold",
+        "body": "Inter / IBM Plex Sans",
+        "mono": "Courier Prime / JetBrains Mono (archive stamps)"
+      },
+      "motionStyle": "2.5D camera parallax across layered cutout photos, highlighter strokes, animated red/orange hand-drawn circles, subtle 12fps tactile paper jitter.",
+      "transitions": "Whip-pan across desk/evidence board, film-burn flash cut, newspaper/spec-sheet slap-in.",
+      "cameraExample": "Kenapa Kamera Hasselblad Ditinggal di Bulan & Tidak Dibawa Pulang NASA? — kolase foto arsip Apollo 11, animasi berat payload, dan diagram modifikasi bodi kamera.",
+      "tools": ["HyperFrames", "Remotion", "GSAP", "Bang Motion", "ElevenLabs Documentary Tone"],
+      "pros": ["Storytelling & watch-time tertinggi untuk topik sejarah, drama industri, dan fun fact", "Mudah menggabungkan foto kamera/lensa asli + gambar referensi user", "Terasa sangat manusiawi & anti-AI-slop"],
+      "cons": ["Kurang kuat untuk simulasi fisika optik 3D mendalam", "Membutuhkan kurasi foto/aset referensi yang cermat"]
+    },
+    {
+      "id": "viewfinder-tactile-hud",
+      "rank": 5,
+      "name": "Viewfinder Tactile HUD & Macro Craft (Jordi Koalitic × Retro-Modern Optical Lab)",
+      "tagline": "Estetika layar bidik kamera (viewfinder) taktil dengan optik makro, efek cahaya anamorphic, dan ASMR mekanik.",
+      "visualReferences": [
+        { "label": "Jordi Koalitic — In-Camera Optics & Macro Visual Hooks", "url": "https://www.youtube.com/@JordiKoalitic" },
+        { "label": "Nikon / Leica / Sony Optical Lab Films", "url": "https://www.youtube.com/@SonyAlphaUniverse" },
+        { "label": "3Blue1Brown — Procedural Mathematical Ray Optics", "url": "https://www.youtube.com/@3blue1brown" }
+      ],
+      "palette": {
+        "background": "#0E1014",
+        "surface": "#181C24",
+        "primaryText": "#F1F5F9",
+        "mutedText": "#8B95A5",
+        "accent": "#FF6B1A",
+        "secondaryAccent": "#22D3EE"
+      },
+      "typography": {
+        "display": "Barlow Condensed / Eurostile-inspired Bold",
+        "body": "Inter",
+        "mono": "OCR-A / JetBrains Mono (EXIF bar: 1/1000 · f/2.8 · ISO 100)"
+      },
+      "motionStyle": "Procedural photon ray-tracing particles, live bokeh rack-focus blur, authentic AF-box tracking lock, camera viewfinder framing marks synced to shutter ASMR.",
+      "transitions": "Shutter-curtain blackout blink (2 frames intentional), rack-focus depth pull, AF green-box lock zoom.",
+      "cameraExample": "Apa Itu Chromatic Aberration & Bagaimana Kaca ED Memperbaikinya? — foton putih pecah jadi RGB saat lewat kaca biasa, lalu disatukan tajam lagi lewat elemen Super ED di balik HUD viewfinder.",
+      "tools": ["Remotion + Three.js + GLSL Shaders", "ManimGX (Ray Optics)", "Tone.js / Shutter ASMR", "FFmpeg NVENC"],
+      "pros": ["Identitas paling otentik bagi kreator fotografi/videografi — langsung dikenali dalam 0.5 detik", "Hooks visual & audio ASMR klik shutter sangat adiktif di Reels/TikTok", "Cocok menggabungkan footage nyata dengan overlay ray-tracing"],
+      "cons": ["Lebih spesifik ke nuansa kamera/teknis (perlu penyesuaian HUD jika dipakai di niche bisnis/lifestyle)", "Overlay viewfinder harus dirancang ringan agar tidak ramai di layar HP"]
+    }
+  ]
+}

@@ -21,18 +21,20 @@ Merakit seluruh potongan visual (AI I2V + Code 2D/3D), menyusun transisi sinemat
    - **Layer 2 — BGM (`bgm.mp3`):** di-*ducking* otomatis (`-18 dB` hingga `-22 dB` di bawah VO saat bicara; boleh naik halus di jeda tanpa VO).
    - **Layer 3 — SFX (`audio/sfx/` via Tone.js / Freesound CC0):** tepat jatuh di aksi visual (*click*, *whoosh*, *pop*, *mechanical tick*, *impact*), level sekitar `-6 dB` hingga `-10 dB` agar memperkuat rasa fisik tanpa menenggelamkan suara.
    - Normalisasi akhir menggunakan FFmpeg `loudnorm=I=-14:TP=-1.5:LRA=11`.
-4. **Subtitle / Captions & Safe Area Ketat:**
-   - Sinkronisasi per kata (*karaoke highlight* / *editorial pop*) langsung dari `audio/words.json`.
-   - **9:16 (1080×1920):** Seluruh teks & subjek kunci WAJIB berada di kotak tengah **`900×1400`** (sisakan bawah `320px`, atas `120px`, kanan `120px` untuk UI TikTok/Reels/Shorts).
-   - **16:9 (1920×1080):** Konten di 90% action-safe, teks/subtitle di 80% title-safe, maksimal 2 baris, ukuran terbaca nyaman di layar HP.
-5. **Render & Ekspor:**
-   - Render master `out/scene.mp4` (`H.264`, `yuv420p`, `-crf 16–18`, `-movflags +faststart`), `out/poster.jpg`, `out/subtitles.srt`, dan opsional `out/loop.webm` (VP8).
-   - Pastikan Remotion/HyperFrames tidak menimpa audio dengan track hening (`-map 0:v:0 -map 1:a:0` jika mux via FFmpeg).
+4. **Subtitle / Captions & Safe Area Ketat (`workflow/guides/social-safe-areas.md`):**
+   - Sinkronisasi per kata (*word-highlight*) langsung dari `audio/words.json`.
+   - **9:16 Default (`1080×1920`, 60 FPS atau 30 FPS):** Seluruh teks, judul, callout, logo, dan subtitle WAJIB berada di **Universal Safe Zone (`X: 72..900 px`, `Y: 260..1380 px`)** — aman dari top tab (`0..260px`), rail kanan Like/Comment/Share (`900..1080px`), dan area caption/nav bawah (`1380..1920px`) TikTok, Instagram Reels, & YouTube Shorts!
+   - **16:9 (`1920×1080`):** Konten di 90% action-safe, teks/subtitle di 80% title-safe, maksimal 2 baris.
+5. **Local GPU NVENC Render & Ekspor (Langsung Jalan Tanpa Prompt Konfirmasi):**
+   - Gunakan `scripts/local_render.mjs` (`npm run render:local`) yang otomatis mendeteksi GPU NVIDIA (`h264_nvenc`), mendukung `--preset {draft,social_30,social_60,master_4k}`, `--resume`, normalisasi `-14 LUFS`, `out/poster.jpg`, 1fps `out/sheet.png`, dan langsung memicu `scripts/qc_video.mjs`.
+   - Pastikan Remotion/HyperFrames tidak menimpa audio dengan track hening (`-map 0:v:0 -map 1:a:0`).
 
 ## Tools Used
-- **Remotion (`npx remotion render`) / HyperFrames (`npx hyperframes render`)**: komposisi multi-track, animasi subtitle/HUD, render frame-accurate.
-- **FFmpeg & FFprobe**: muxing video+audio (`-map`), BGM ducking (`sidechaincompress` / `volume`), normalisasi loudness (`loudnorm=-14 LUFS`), encoding final (`libx264 -crf 16 -pix_fmt yuv420p -movflags +faststart`), ekstraksi thumbnail `poster.jpg`, dan ekspor `loop.webm`.
-- **Tone.js / Python `scipy`/`numpy`**: sintesis SFX deterministik yang terkunci ke frame/beat.
+- **`scripts/local_render.mjs` (`npm run render:local`)**: pipeline render lokal GPU NVIDIA NVENC (`h264_nvenc` / fallback `libx264`) dengan progress real-time dan resume state.
+- **Remotion (`npx remotion render --gl=angle`) / HyperFrames (`npx hyperframes render`)**: komposisi multi-track, animasi subtitle/HUD, render frame-accurate.
+- **FFmpeg & FFprobe**: muxing video+audio (`-map`), BGM ducking (`sidechaincompress`), normalisasi loudness (`loudnorm=-14 LUFS`), encoding GPU NVENC (`h264_nvenc -preset p6 -cq 18 -pix_fmt yuv420p -movflags +faststart`), ekstraksi thumbnail `poster.jpg`, dan contact sheet `sheet.png`.
+- **Tone.js / Python `scipy`/`numpy`**: sintesis SFX mekanik deterministik yang terkunci ke frame/beat.
+- **`scripts/safe-areas.mjs` & `scripts/qc_video.mjs`**: verifikasi Safe Area & gerbang QC otomatis.
 - **Template Output:** `templates/agent-outputs/11_video_edit_manifest.md`.
 
 ## Output Artifacts

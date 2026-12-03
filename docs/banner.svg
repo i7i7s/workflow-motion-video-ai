@@ -1,69 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0E14"/>
-      <stop offset="55%" stop-color="#111622"/>
-      <stop offset="100%" stop-color="#0D1017"/>
-    </linearGradient>
-    <radialGradient id="glow1" cx="220" cy="160" r="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    
+      <linearGradient id="bkGradMain" x1="15%" y1="5%" x2="88%" y2="95%">
+        <stop offset="0%" stop-color="#FFA52B"/>
+        <stop offset="45%" stop-color="#FF6B1A"/>
+        <stop offset="100%" stop-color="#E34308"/>
+      </linearGradient>
+      <linearGradient id="bkGradTopRight" x1="10%" y1="0%" x2="90%" y2="100%">
+        <stop offset="0%" stop-color="#FF9724"/>
+        <stop offset="68%" stop-color="#F85A10"/>
+        <stop offset="100%" stop-color="#C83405"/>
+      </linearGradient>
+      <linearGradient id="bkGradFold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9A2603"/>
+        <stop offset="100%" stop-color="#D9410A"/>
+      </linearGradient>
+      <linearGradient id="bkGradLower" x1="0%" y1="15%" x2="100%" y2="95%">
+        <stop offset="0%" stop-color="#FF7F1F"/>
+        <stop offset="60%" stop-color="#F7550F"/>
+        <stop offset="100%" stop-color="#D83B07"/>
+      </linearGradient>
+    
+    <radialGradient id="bnBg" cx="46%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#1B202C"/>
+      <stop offset="55%" stop-color="#0D1017"/>
+      <stop offset="100%" stop-color="#06070A"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="980" cy="90" r="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF6B3D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#FF6B3D" stop-opacity="0"/>
+    <radialGradient id="bnGlow" cx="35%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#FF6B1A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF6B1A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accent" x1="80" y1="70" x2="260" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#FF6B3D"/>
-    </linearGradient>
+    <pattern id="bnGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
   </defs>
 
-  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
-  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect width="1500" height="500" fill="url(#bnBg)"/>
+  <rect width="1500" height="500" fill="url(#bnGrid)"/>
+  <rect width="1500" height="500" fill="url(#bnGlow)"/>
 
-  <!-- Subtle precision grid -->
-  <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
-    <path d="M0 80H1200M0 160H1200M0 240H1200"/>
-    <path d="M120 0V320M240 0V320M360 0V320M480 0V320M600 0V320M720 0V320M840 0V320M960 0V320M1080 0V320"/>
-  </g>
-  <rect x="1" y="1" width="1198" height="318" rx="19" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2"/>
-
-  <!-- Left Logo Emblem -->
-  <g transform="translate(88, 68)">
-    <rect width="184" height="184" rx="40" fill="#0E121B" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5"/>
-    <circle cx="92" cy="92" r="62" stroke="url(#accent)" stroke-width="4.5" stroke-dasharray="82 16" stroke-linecap="round"/>
-    <circle cx="92" cy="92" r="40" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
-    <path d="M78 67C78 63.4 81.9 61.2 85 63L123 85.4C126 87.2 126 91.6 123 93.4L85 115.8C81.9 117.6 78 115.4 78 111.8V67Z" fill="#F8FAFC"/>
-    <rect x="74" y="88" width="8" height="8" rx="1.5" transform="rotate(45 78 92)" fill="#FF6B3D"/>
+  <!-- Subtle optical viewfinder corner ticks inside safe area -->
+  <g stroke="#FF6B1A" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <path d="M 170 95 L 170 70 L 200 70"/>
+    <path d="M 1300 70 L 1330 70 L 1330 95"/>
+    <path d="M 170 405 L 170 430 L 200 430"/>
+    <path d="M 1300 430 L 1330 430 L 1330 405"/>
   </g>
 
-  <!-- Title & Subtitle -->
-  <g transform="translate(316, 98)">
-    <rect x="0" y="-22" width="236" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.35"/>
-    <text x="16" y="-5" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">MODEL-AGNOSTIC · 12 AI AGENTS</text>
+  <!-- Centered Logo Mark + Wordmark (guaranteed inside YouTube mobile/desktop safe zone 1546x423!) -->
+  <g transform="translate(330, 136) scale(0.44)">
+    
+    <!-- Subtle inner tuck under the upper B bowl (gives iconic ribbon-fold depth) -->
+    <path d="M 326 196 C 358 196 368 209 354 221 C 343 229 322 217 308 204 Z" fill="url(#bkGradFold)"/>
 
-    <text x="0" y="54" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">workflow-motion-video-ai</text>
-    <text x="0" y="92" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400">Universal Hybrid AI Video &amp; 2D/3D Motion Graphics Production Pipeline</text>
+    <!-- Blade 1: Top-Left Wedge (forms top-left corner + upper-left aperture edge) -->
+    <path d="M 142 74 L 278 74 L 182 232 L 122 152 Z" fill="url(#bkGradMain)"/>
 
-    <!-- Pills -->
-    <g transform="translate(0, 120)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
-      <rect x="0" y="0" width="128" height="30" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.1"/>
-      <text x="16" y="19" fill="#E2E8F0">Claude / GPT</text>
+    <!-- Blade 2: Top-Right Curved Bowl of "B" (forms top aperture edge & upper right arch) -->
+    <path d="M 294 74 C 378 74 416 122 406 176 C 402 198 386 210 366 208 C 346 206 326 196 300 196 L 216 196 Z" fill="url(#bkGradTopRight)"/>
 
-      <rect x="140" y="0" width="142" height="30" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.1"/>
-      <text x="156" y="19" fill="#E2E8F0">Gemini 4 Neon</text>
+    <!-- Blade 3: Middle-Right Curved Blade (upper slope of lower B bowl) -->
+    <path d="M 304 210 C 376 232 424 282 420 356 C 419 374 414 388 408 398 L 326 286 Z" fill="url(#bkGradLower)"/>
 
-      <rect x="294" y="0" width="198" height="30" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.1"/>
-      <text x="310" y="19" fill="#E2E8F0">Remotion · HyperFrames</text>
+    <!-- Blade 4: Bottom-Right Curved Corner Blade -->
+    <path d="M 320 300 L 400 409 C 380 432 346 442 300 442 L 250 442 Z" fill="url(#bkGradLower)"/>
 
-      <rect x="504" y="0" width="150" height="30" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.1"/>
-      <text x="520" y="19" fill="#E2E8F0">Three.js · FFmpeg</text>
+    <!-- Blade 5: Bottom-Left Base Bar (forms flat bottom of B + lower aperture edge) -->
+    <path d="M 102 380 L 304 316 L 234 442 L 96 442 Z" fill="url(#bkGradMain)"/>
 
-      <rect x="666" y="0" width="124" height="30" rx="8" fill="#FF6B3D" fill-opacity="0.18" stroke="#FF6B3D" stroke-opacity="0.45"/>
-      <text x="684" y="19" fill="#FDBA74">ElevenLabs</text>
-    </g>
+    <!-- Blade 6: Lower-Left Spine Triangle (connects left stem + lower-left aperture edge) -->
+    <path d="M 119 170 L 204 286 L 105 362 Z" fill="url(#bkGradMain)"/>
+  
+  </g>
+
+  <g transform="translate(600, 250)">
+    <text x="0" y="-41.4" fill="#FF6B1A" font-family="Consolas, 'JetBrains Mono', monospace" font-size="15" font-weight="700" letter-spacing="5">LOCAL GPU · 9:16 VERTICAL · MULTI-AGENT STUDIO</text>
+    <text x="0" y="31.28" fill="#F8FAFC" font-family="'Segoe UI', 'Space Grotesk', Inter, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="14">BUKAAN</text>
+    <text x="2" y="66.24" fill="#CBD5E1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="2">Universal Multi-Agent AI Video & Social Content Studio</text>
   </g>
 </svg>

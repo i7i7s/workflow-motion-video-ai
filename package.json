@@ -1,7 +1,7 @@
 {
   "name": "workflow-motion-video-ai",
-  "version": "1.0.0",
-  "description": "Universal, model-agnostic 12-agent hybrid AI video & motion graphics production workflow (Claude, GPT/Codex, Gemini, Cursor, Antigravity) with ElevenLabs timestamps, Remotion/HyperFrames/Three.js, and self-review QC.",
+  "version": "2.0.0",
+  "description": "Universal, model-agnostic multi-agent AI video & social content studio (Gemini, Claude, GPT/Codex, Cursor, Antigravity) with Storytelling Craft, Videographer Transitions, 9:16 Safe Areas, ElevenLabs TTS, Local GPU NVENC Rendering, and Automated QC.",
   "repository": {
     "type": "git",
     "url": "https://github.com/i7i7s/workflow-motion-video-ai.git"
@@ -9,11 +9,34 @@
   "scripts": {
     "setup:win": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1",
     "setup:unix": "bash scripts/setup.sh",
-    "hf:doctor": "npx hyperframes doctor --json"
+    "hf:doctor": "npx hyperframes doctor --json",
+    "render:probe": "node scripts/local_render.mjs --probe",
+    "render:local": "node scripts/local_render.mjs",
+    "qc:video": "node scripts/qc_video.mjs",
+    "vo:elevenlabs": "node scripts/elevenlabs_tts.mjs",
+    "social:pack": "node scripts/generate_social_pack.mjs",
+    "ref:brief": "node scripts/reference_brief.mjs",
+    "brand:build": "node scripts/build_brand_and_previews.mjs"
   },
-  "keywords": ["ai-video", "multi-agent", "motion-graphics", "remotion", "hyperframes", "threejs", "elevenlabs", "workflow"],
+  "keywords": [
+    "ai-video",
+    "multi-agent",
+    "motion-graphics",
+    "storytelling",
+    "cinematography",
+    "remotion",
+    "hyperframes",
+    "threejs",
+    "elevenlabs",
+    "nvenc",
+    "tiktok",
+    "reels",
+    "shorts",
+    "workflow"
+  ],
   "license": "MIT",
   "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.43.0",
     "@google/genai": "^3.7.0",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
@@ -30,6 +53,7 @@
     "@types/three": "^0.187.0",
     "animejs": "^5.0.0",
     "d3": "^7.9.2",
+    "dotenv": "^17.3.1",
     "gsap": "^3.15.1",
     "hyperframes": "^0.10.10",
     "lottie-web": "^5.13.0",

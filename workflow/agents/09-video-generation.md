@@ -24,12 +24,13 @@ Pilih engine yang paling tepat sesuai `07_shotlist_prompts.json`:
 - **ManimGX (`.venv/Scripts/manimgx.exe`):** untuk animasi matematika, optik, kurva eksposur, dan 3D ala 3Blue1Brown berbasis GPU.
 - **Lemo-Opuscar / Bang Motion:** untuk gaya artistik sinematik (99 gaya) atau explainer 6 gaya Bahasa Indonesia.
 
-### Hukum Keras Track B (Wajib untuk Semua Model AI)
-1. **100% Frame-Driven:** Dilarang CSS animations/transitions, `Date.now()`, `setTimeout`, `setInterval`. Semua properti gerak dihitung dari `useCurrentFrame()` atau `tl.time()`.
-2. **Seeded Random:** Dilarang `Math.random()` — wajib `random('seed-i')` atau `mulberry32`.
-3. **3D Tanpa Flicker:** Di `<ThreeCanvas>` Remotion, animasikan kamera & mesh dari `useCurrentFrame()`, **JANGAN** pakai `useFrame()` dari React Three Fiber.
-4. **Pisahkan Timing & Copy:** Baca semua frame & kurva easing dari `keys.json` (`key()` & `useSquash()`), dan taruh teks/warna di Zod `sceneSchema`.
-5. **Satu Aksi Utama per Shot + Ruang Bernapas:** Beri *hold* ≥ 0.5–1.0 detik setelah informasi kunci mendarat agar terbaca di layar HP.
+### Hukum Keras Track B (Wajib untuk Semua Model AI — Anti-Kaku!)
+1. **Muat Skill `.agents/skills/cinematography-transitions/SKILL.md`:** Gunakan kamera orbital kontinu (monotone-cubic spline), dynamic FOV rack (`camera.updateProjectionMatrix()`), staggered spring cascade berbasis massa (dilarang 1 skalar linear seragam untuk semua komponen!), fisika terhubung (*coupled optics/mechanisms*), dan animated studio strip-light sweeps.
+2. **100% Frame-Driven:** Dilarang CSS animations/transitions, `Date.now()`, `setTimeout`, `setInterval`. Semua properti gerak dihitung dari `useCurrentFrame()` atau `tl.time()`.
+3. **Seeded Random:** Dilarang `Math.random()` — wajib `random('seed-i')` atau `mulberry32`.
+4. **3D Tanpa Flicker:** Di `<ThreeCanvas>` Remotion, animasikan kamera & mesh dari `useCurrentFrame()`, **JANGAN** pakai `useFrame()` dari React Three Fiber.
+5. **Pisahkan Timing & Copy:** Baca semua frame & beat dari `keys.json`, taruh teks/warna & `safeAreaOverlay` di Zod `sceneSchema`, dan periksa `references/reference_brief.md` jika user menjatuhkan gambar referensi.
+6. **Satu Aksi Utama per Shot + Ruang Bernapas:** Beri *hold* ≥ 0.5–1.0 detik setelah informasi kunci mendarat agar terbaca di layar HP.
 
 ## Tools Used
 - **Track A (AI I2V):** Veo / Kling / Sora / Runway / fal.ai + **FFmpeg** (normalisasi fps, resolusi, dan codec klip mentah).

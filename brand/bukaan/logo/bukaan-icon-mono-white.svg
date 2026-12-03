@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs></defs>
+  
+  <g>
+    <!-- Subtle inner tuck under the upper B bowl (gives iconic ribbon-fold depth) -->
+    <path d="M 326 196 C 358 196 368 209 354 221 C 343 229 322 217 308 204 Z" fill="rgba(255,255,255,0.55)"/>
+
+    <!-- Blade 1: Top-Left Wedge (forms top-left corner + upper-left aperture edge) -->
+    <path d="M 142 74 L 278 74 L 182 232 L 122 152 Z" fill="#FFFFFF"/>
+
+    <!-- Blade 2: Top-Right Curved Bowl of "B" (forms top aperture edge & upper right arch) -->
+    <path d="M 294 74 C 378 74 416 122 406 176 C 402 198 386 210 366 208 C 346 206 326 196 300 196 L 216 196 Z" fill="#FFFFFF"/>
+
+    <!-- Blade 3: Middle-Right Curved Blade (upper slope of lower B bowl) -->
+    <path d="M 304 210 C 376 232 424 282 420 356 C 419 374 414 388 408 398 L 326 286 Z" fill="#FFFFFF"/>
+
+    <!-- Blade 4: Bottom-Right Curved Corner Blade -->
+    <path d="M 320 300 L 400 409 C 380 432 346 442 300 442 L 250 442 Z" fill="#FFFFFF"/>
+
+    <!-- Blade 5: Bottom-Left Base Bar (forms flat bottom of B + lower aperture edge) -->
+    <path d="M 102 380 L 304 316 L 234 442 L 96 442 Z" fill="#FFFFFF"/>
+
+    <!-- Blade 6: Lower-Left Spine Triangle (connects left stem + lower-left aperture edge) -->
+    <path d="M 119 170 L 204 286 L 105 362 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
