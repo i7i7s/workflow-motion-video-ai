@@ -1,4 +1,4 @@
-﻿[submodule "tools/bang-motion"]
+[submodule "tools/bang-motion"]
 	path = tools/bang-motion
 	url = https://github.com/bangtutorial/bang-motion.git
 [submodule "tools/blender-skills"]
