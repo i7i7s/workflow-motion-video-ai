@@ -1,0 +1,9 @@
+---
+description: Universal 12-Agent Hybrid AI Video & Motion Production Workflow
+globs: ["**/*"]
+alwaysApply: true
+---
+
+Read and follow `AGENTS.md` in the repository root as the canonical source of truth.
+When executing any stage of video production, load the matching agent contract in `workflow/agents/01..12-*.md` and read/update `projects/<slug>/episode-state.json`.
+Never commit `.env`, `projects/`, `assets/`, `node_modules/`, or `.venv/`.

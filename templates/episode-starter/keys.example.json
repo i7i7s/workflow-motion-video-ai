@@ -1,0 +1,37 @@
+{
+  "fps": 60,
+  "durationInFrames": 900,
+  "size": [1080, 1920],
+  "beats": {
+    "b1": {
+      "what": "Hero visual enters immediately on frame 0 (no fade from black) + title pop",
+      "keys": [
+        { "f": 0, "scale": 0.92 },
+        { "f": 22, "scale": 1.0, "ease": "back" }
+      ]
+    },
+    "b2": {
+      "what": "Main object drops into frame and squashes on contact",
+      "keys": [
+        { "f": 24, "y": -420 },
+        { "f": 60, "y": 0, "ease": "in" }
+      ],
+      "contact": 60
+    },
+    "b3": {
+      "what": "Diagram elements slide up in sequence",
+      "keys": [
+        { "f": 90, "y": 80 },
+        { "f": 130, "y": 0, "ease": "out" }
+      ],
+      "stagger": 14
+    },
+    "b4": {
+      "what": "Final payoff hold / seamless loop handoff",
+      "keys": [
+        { "f": 840, "p": 0 },
+        { "f": 900, "p": 1, "ease": "inOut" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hybrid Shotlist & Prompt Specification",
+  "type": "object",
+  "required": ["slug", "aspect_ratio", "fps", "shots"],
+  "properties": {
+    "slug": { "type": "string" },
+    "aspect_ratio": { "type": "string", "enum": ["9:16", "16:9", "1:1"] },
+    "fps": { "type": "integer" },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "beat_id", "start_sec", "end_sec", "engine_track", "visual_summary"],
+        "properties": {
+          "shot_id": { "type": "string" },
+          "beat_id": { "type": "string" },
+          "start_sec": { "type": "number" },
+          "end_sec": { "type": "number" },
+          "engine_track": {
+            "type": "string",
+            "enum": ["ai-i2v", "code-anatomy", "code-threejs", "code-remotion", "code-hyperframes", "code-manim", "code-data", "code-explainer", "hybrid"]
+          },
+          "visual_summary": { "type": "string" },
+          "on_screen_text": { "type": "string" },
+          "camera_move": { "type": "string" },
+          "transition_in": { "type": "string" },
+          "image_prompt": { "type": "string" },
+          "video_prompt": { "type": "string" },
+          "reference_assets": { "type": "array", "items": { "type": "string" } },
+          "sfx_cues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["at_sec", "description"],
+              "properties": {
+                "at_sec": { "type": "number" },
+                "description": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

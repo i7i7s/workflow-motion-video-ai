@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Animation Keys Timing Contract",
+  "type": "object",
+  "required": ["fps", "durationInFrames", "size", "beats"],
+  "properties": {
+    "fps": { "type": "integer", "enum": [24, 30, 60] },
+    "durationInFrames": { "type": "integer", "minimum": 1 },
+    "size": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 },
+    "beats": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["what", "keys"],
+        "properties": {
+          "what": { "type": "string" },
+          "keys": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["f"],
+              "properties": {
+                "f": { "type": "integer", "minimum": 0 },
+                "ease": { "type": "string", "enum": ["in", "out", "inOut", "back", "linear"] }
+              },
+              "additionalProperties": { "type": "number" }
+            }
+          },
+          "contact": { "type": "integer", "minimum": 0 },
+          "stagger": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

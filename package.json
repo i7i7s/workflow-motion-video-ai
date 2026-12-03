@@ -1,0 +1,50 @@
+{
+  "name": "workflow-motion-video-ai",
+  "version": "1.0.0",
+  "description": "Universal, model-agnostic 12-agent hybrid AI video & motion graphics production workflow (Claude, GPT/Codex, Gemini, Cursor, Antigravity) with ElevenLabs timestamps, Remotion/HyperFrames/Three.js, and self-review QC.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/i7i7s/workflow-motion-video-ai.git"
+  },
+  "scripts": {
+    "setup:win": "powershell -ExecutionPolicy Bypass -File scripts/setup.ps1",
+    "setup:unix": "bash scripts/setup.sh",
+    "hf:doctor": "npx hyperframes doctor --json"
+  },
+  "keywords": ["ai-video", "multi-agent", "motion-graphics", "remotion", "hyperframes", "threejs", "elevenlabs", "workflow"],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/lottie": "^4.0.548",
+    "@remotion/motion-blur": "^4.0.548",
+    "@remotion/player": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "@remotion/transitions": "^4.0.548",
+    "@remotion/zod-types": "^4.0.548",
+    "@types/d3": "^7.4.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "animejs": "^5.0.0",
+    "d3": "^7.9.2",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.10",
+    "lottie-web": "^5.13.0",
+    "motion": "^14.14.0",
+    "playwright-core": "^1.65.2",
+    "postprocessing": "^6.39.6",
+    "puppeteer-core": "^26.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548",
+    "three": "^0.187.0",
+    "tone": "^15.1.22",
+    "two.js": "^0.8.24",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "zod": "^4.6.7"
+  }
+}

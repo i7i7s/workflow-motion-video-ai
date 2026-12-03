@@ -1,0 +1,43 @@
+# === Secrets & Local Environment ===
+.env
+.env.*
+!.env.example
+
+# === Dependencies & Virtual Environments ===
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+package-lock.json
+
+# === Personal Channels, Episodes & Media Outputs (NEVER push to GitHub) ===
+projects/
+assets/
+out/
+renders/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# === Third-Party Cloned Toolkits (installed via scripts/setup.ps1 or setup.sh from tools/manifest.json) ===
+tools/*
+!tools/manifest.json
+!tools/neon-render-loop/
+!tools/neon-render-loop/**
+
+# === Third-Party Copied Skills (re-populated by setup scripts) ===
+.agents/skills/*
+!.agents/skills/neon-render-loop/
+!.agents/skills/neon-render-loop/**
+
+# === OS / Editor Junk ===
+.DS_Store
+Thumbs.db
+*.log
+.hyperframes/
+.cache/

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Episode State",
+  "type": "object",
+  "required": ["slug", "topic", "language", "aspect_ratio", "fps", "stages", "gates", "qc"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "topic": { "type": "string" },
+    "language": { "type": "string", "default": "id" },
+    "aspect_ratio": { "type": "string", "enum": ["9:16", "16:9", "1:1"] },
+    "resolution": { "type": "array", "items": { "type": "integer" }, "minItems": 2, "maxItems": 2 },
+    "fps": { "type": "integer", "enum": [24, 30, 60] },
+    "target_duration_sec": { "type": "number" },
+    "audio_duration_sec": { "type": ["number", "null"] },
+    "stages": {
+      "type": "object",
+      "properties": {
+        "trend_research": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "story_idea": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "hook_generator": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "story_structure": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "script_writer": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "voice_over": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "character_designer": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "visual_prompt_engineer": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "image_generation": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "video_generation": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "video_editor": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] },
+        "quality_control": { "type": "string", "enum": ["pending", "in_progress", "done", "skipped"] }
+      }
+    },
+    "gates": {
+      "type": "object",
+      "properties": {
+        "script_approved": { "type": "boolean" },
+        "storyboard_approved": { "type": "boolean" }
+      }
+    },
+    "qc": {
+      "type": "object",
+      "properties": {
+        "round": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "max_rounds": { "type": "integer", "default": 3 },
+        "verdict": { "type": "string", "enum": ["PENDING", "FIX", "SHIP", "ESCALATED"] },
+        "failed_beats": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

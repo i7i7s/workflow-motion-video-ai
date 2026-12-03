@@ -1,0 +1,25 @@
+{
+  "description": "Catalog of open-source video, 3D, motion graphics, and AI agent skill repositories installed via scripts/setup.ps1 or scripts/setup.sh.",
+  "repos": [
+    { "name": "lemo-opuscar", "url": "https://github.com/lemomo-ai/lemo-opuscar.git", "path": "tools/lemo-opuscar", "category": "film-styles", "register_skill": "tools/lemo-opuscar/plugin/skills/lemo-opuscar" },
+    { "name": "bang-motion", "url": "https://github.com/bangtutorial/bang-motion.git", "path": "tools/bang-motion", "category": "explainer-html", "register_skill": "tools/bang-motion" },
+    { "name": "img2threejs", "url": "https://github.com/img2threejs/img2threejs.git", "path": "tools/img2threejs", "category": "3d-threejs", "register_skill": "tools/img2threejs" },
+    { "name": "remotion-skills", "url": "https://github.com/remotion-dev/skills.git", "path": "tools/remotion-skills", "category": "remotion", "register_skill": "tools/remotion-skills/skills/remotion-best-practices", "skill_alias": "remotion-best-practices" },
+    { "name": "openmotion", "url": "https://github.com/nexu-io/openmotion.git", "path": "tools/openmotion", "category": "video-studio", "register_skill": "tools/openmotion/skills/openmotion" },
+    { "name": "brag", "url": "https://github.com/latent-spaces/brag.git", "path": "tools/brag", "category": "launch-video", "register_skill": "tools/brag/skills/brag" },
+    { "name": "transitions-dev", "url": "https://github.com/Jakubantalik/transitions.dev.git", "path": "tools/transitions-dev", "category": "ui-motion", "register_skill": "tools/transitions-dev/skills/transitions-dev" },
+    { "name": "react-bits", "url": "https://github.com/DavidHDev/react-bits.git", "path": "tools/react-bits", "category": "ui-components" },
+    { "name": "gemini-skills", "url": "https://github.com/google-gemini/gemini-skills.git", "path": "tools/gemini-skills", "category": "gemini", "register_skill": "tools/gemini-skills/skills/gemini-api-dev", "skill_alias": "gemini-api-dev" },
+    { "name": "gemini-demolab", "url": "https://github.com/google-gemini/demolab.git", "path": "tools/gemini-demolab", "category": "gemini", "register_skill": "tools/gemini-demolab/skills/gemini-frontend-design", "skill_alias": "gemini-frontend-design" },
+    { "name": "gemini-api-cli", "url": "https://github.com/google-gemini/gemini-api-cli.git", "path": "tools/gemini-api-cli", "category": "gemini" },
+    { "name": "blender-skills", "url": "https://github.com/EL4CTEO/blender-skills.git", "path": "tools/blender-skills", "category": "3d-blender", "register_skill": "tools/blender-skills/skills/blender-core", "skill_alias": "blender-core" },
+    { "name": "iart-explainer-video", "url": "https://github.com/iart-ai/explainer-video-skills.git", "path": "tools/iart-packs/explainer-video-skills", "category": "iart", "register_skill": "tools/iart-packs/explainer-video-skills/skills/explainer-video" },
+    { "name": "iart-short-form-video", "url": "https://github.com/iart-ai/tiktok-video-skills.git", "path": "tools/iart-packs/tiktok-video-skills", "category": "iart", "register_skill": "tools/iart-packs/tiktok-video-skills/skills/short-form-video" },
+    { "name": "iart-threejs-animation", "url": "https://github.com/iart-ai/webgl-animation-skills.git", "path": "tools/iart-packs/webgl-animation-skills", "category": "iart", "register_skill": "tools/iart-packs/webgl-animation-skills/skills/threejs-animation" },
+    { "name": "iart-map-animation", "url": "https://github.com/iart-ai/map-animation-skills.git", "path": "tools/iart-packs/map-animation-skills", "category": "iart", "register_skill": "tools/iart-packs/map-animation-skills/skills/map-animation" },
+    { "name": "iart-chart-animation", "url": "https://github.com/iart-ai/data-animation-skills.git", "path": "tools/iart-packs/data-animation-skills", "category": "iart", "register_skill": "tools/iart-packs/data-animation-skills/skills/chart-animation" },
+    { "name": "iart-kinetic-typography", "url": "https://github.com/iart-ai/kinetic-typography-skills.git", "path": "tools/iart-packs/kinetic-typography-skills", "category": "iart", "register_skill": "tools/iart-packs/kinetic-typography-skills/skills/kinetic-typography" },
+    { "name": "iart-manim", "url": "https://github.com/iart-ai/manim-skills.git", "path": "tools/iart-packs/manim-skills", "category": "iart", "register_skill": "tools/iart-packs/manim-skills/skills/manim" },
+    { "name": "iart-soundtrack", "url": "https://github.com/iart-ai/javascript-animation-skills.git", "path": "tools/iart-packs/javascript-animation-skills", "category": "iart", "register_skill": "tools/iart-packs/javascript-animation-skills/skills/soundtrack" }
+  ]
+}

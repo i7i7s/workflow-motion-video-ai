@@ -1,0 +1,34 @@
+{
+  "slug": "example-episode",
+  "topic": "Replace with your episode topic",
+  "language": "id",
+  "aspect_ratio": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "target_duration_sec": 60,
+  "audio_duration_sec": null,
+  "stages": {
+    "trend_research": "pending",
+    "story_idea": "pending",
+    "hook_generator": "pending",
+    "story_structure": "pending",
+    "script_writer": "pending",
+    "voice_over": "pending",
+    "character_designer": "pending",
+    "visual_prompt_engineer": "pending",
+    "image_generation": "pending",
+    "video_generation": "pending",
+    "video_editor": "pending",
+    "quality_control": "pending"
+  },
+  "gates": {
+    "script_approved": false,
+    "storyboard_approved": false
+  },
+  "qc": {
+    "round": 0,
+    "max_rounds": 3,
+    "verdict": "PENDING",
+    "failed_beats": []
+  }
+}
