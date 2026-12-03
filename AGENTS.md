@@ -26,7 +26,7 @@
 
 | # | Agent | Spec File | Primary Output |
 |---|---|---|---|
-| 01 | Trend Research Agent | `workflow/agents/01-trend-research.md` | `01_trend_brief.md` |
+| 01 | Trend & Deep Internet Research Agent *(Wajib Web Search)* | `workflow/agents/01-trend-research.md` | `01_trend_brief.md` |
 | 02 | Story Idea Agent *(loads `storytelling-craft`)* | `workflow/agents/02-story-idea.md` | `02_story_concept.md` |
 | 03 | Hook Generator Agent *(loads `storytelling-craft`)* | `workflow/agents/04-hook-generator.md` | `03_hooks.md` |
 | 04 | Story Structure Agent *(loads `storytelling-craft`)* | `workflow/agents/05-story-structure.md` | `04_story_structure.md` |
