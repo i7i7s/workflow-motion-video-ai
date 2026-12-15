@@ -45,17 +45,11 @@ Installed reproducibly via `npm run setup:win` or `npm run setup:unix` (never bu
 
 | Toolkit | Author / Maintainer | License | Repository |
 |---|---|---|---|
-| **Lemo-Opuscar** (99 code-rendered film styles) | SecondFirst Pty Ltd / LemoLab | Lemo-Opuscar License (see repo `LICENSE` & `REUSE.toml`) | https://github.com/lemomo-ai/lemo-opuscar |
-| **Bang Motion** (6 Indonesian explainer styles) | Bang Tutorial | MIT | https://github.com/bangtutorial/bang-motion |
+| **Lemo-Opuscar** (99 code-rendered film styles — template baseline) | SecondFirst Pty Ltd / LemoLab | Lemo-Opuscar License (see repo `LICENSE` & `REUSE.toml`) | https://github.com/lemomo-ai/lemo-opuscar |
+| **Awesome Opus 5.5 Videos** (703 Claude Opus 5.5 code-video prompts) | Yihui (`yihui-dev`) | MIT | https://github.com/yihui-dev/awesome-opus5-5-videos |
+| **ClaudeAnimationBase** (hand-painted 2D character animation kit in p5.js + p5.brush) | John Heibel (`JohnHeibel`) | MIT | https://github.com/JohnHeibel/ClaudeAnimationBase |
 | **img2threejs** (reference image → procedural Three.js) | img2threejs Contributors | Apache-2.0 | https://github.com/img2threejs/img2threejs |
 | **Remotion Skills** (14 official Remotion best-practice skills) | Remotion | MIT | https://github.com/remotion-dev/skills |
-| **OpenMotion** (reference-driven motion studio) | Nexu.io | Apache-2.0 | https://github.com/nexu-io/openmotion |
-| **Brag** (launch video generator) | Shunit Haviv Hakimi / Latent Spaces | MIT | https://github.com/latent-spaces/brag |
-| **Transitions.dev** (43+ tuned UI transitions) | Jakub Antalik | Transitions.dev License | https://github.com/Jakubantalik/transitions.dev |
-| **React Bits** (animated UI component references) | David Haz | MIT + Commons Clause v1.0 | https://github.com/DavidHDev/react-bits |
-| **Gemini Skills / DemoLab / API CLI** | Google Gemini Team | Apache-2.0 | https://github.com/google-gemini |
-| **Blender Skills** (28 Blender 5.x workflow skills) | EL4CTEO | MIT | https://github.com/EL4CTEO/blender-skills |
-| **iArt Motion Skills** (9 packs / 22 skills) | iart.ai | MIT | https://github.com/iart-ai |
 
 ---
 

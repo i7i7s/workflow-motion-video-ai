@@ -35,6 +35,8 @@ outputs/*
 !.agents/skills/storytelling-craft/**
 !.agents/skills/cinematography-transitions/
 !.agents/skills/cinematography-transitions/**
+.claude/skills/img2threejs/
+.claude/skills/remotion-best-practices/
 
 # === OS / Editor Junk ===
 .DS_Store

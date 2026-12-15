@@ -48,7 +48,7 @@
     "captionStyle": "Centered symmetric word-highlighted frosted obsidian pill (X: 60..1020px, Y: 1520..1620px)"
   },
   "cameraAndMotion": {
-    "fps": 60,
+    "fps": 30,
     "cameraPath": "Continuous C1-smooth orbital dolly + dynamic FOV rack + micro breathing",
     "separation": "Unlock anticipation -> shell peel -> mass-weighted staggered cascade with spring overshoot",
     "reassembly": "Bottom-up rapid magnetic snap lock + 2-frame camera recoil settle",

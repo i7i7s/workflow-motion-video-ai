@@ -20,7 +20,9 @@
 - `lib/motion-engine/` — Reusable studio extreme motion graphics library (`physics.ts`, `audio-reactive.ts`, `presets.ts` [10 composable presets], `three-vfx.tsx` [volumetric lights, 7-mode particle system, animated depth grids], `kinetic-type.tsx` [masked headlines, dynamic transitions, HUD rings]).
 - `scripts/` — `local_render.mjs` (GPU NVENC), `qc_video.mjs`, `qc_motion.mjs` (static-frame & motion energy QC), `extract_audio_envelope.py` (DSP audio-reactive envelope), `elevenlabs_tts.mjs`, `elevenlabs_vo.py`, `generate_social_pack.mjs`, `reference_brief.mjs`, `safe-areas.mjs`.
 - `templates/agent-outputs/` — Reusable, human-readable Markdown templates for every agent stage.
-- `tools/` — All 22 integrated open-source video, 3D & motion toolkits linked cleanly as Git Submodules (`tools/README.md`).
+- `tools/` — 6 curated open-source video, 3D & motion toolkits (`tools/README.md`): `lemo-opuscar` (99 video style templates), `awesome-opus5-5-videos` (703 Claude Opus 5.5 prompts), `claude-animation-base` (Claude p5.brush 2D character animation), `img2threejs`, `remotion-skills`, and `neon-render-loop` (Antigravity/Gemini 10fps self-review).
+- `.claude/` — **Claude Opus 5.5 / Claude Code exclusive** skills (`claude-video-director`, `lemo-opuscar-templates`, `opus55-video-prompts`, `claude-animation-base`) & `/start-studio` command (loaded via `CLAUDE.md`).
+- `.agents/` — **Antigravity / Gemini 4 Neon** workspace rules & 6 curated video skills (loaded via `GEMINI.md`).
 - `CREDITS.md` — Complete attribution, SPDX licenses, and open-source vs. paid API guide.
 
 ## 3. The 13-Agent Pipeline (Optimal Execution Order)
@@ -35,7 +37,7 @@
 | 06 | Voice Over Agent *(runs early!)* | `workflow/agents/10-voice-over-elevenlabs.md` | `audio/vo_master.mp3`, `audio/words.json`, `audio/subtitles.srt` |
 | 07 | Character & Asset Designer *(parallel w/ VO)* | `workflow/agents/06-character-designer.md` | `06_character_bible.md` |
 | 08 | Visual Prompt & Shot Engineer *(optional `references/`)* | `workflow/agents/07-visual-prompt-engineer.md` | `07_shotlist_prompts.json`, `keys.json` |
-| 09 | Image Generation Agent | `workflow/agents/08-image-generation.md` | `assets/images/`, `08_asset_manifest.json` |
+| 09 | Image Generation Agent *(optional — skipped on 100% code renders)* | `workflow/agents/08-image-generation.md` | `assets/images/`, `08_asset_manifest.json` |
 | 10 | Video & 3D Motion Agent *(loads `cinematography-transitions`)* | `workflow/agents/09-video-generation.md` | `shots/`, `src/` |
 | 11 | Local Video Editor & GPU Renderer | `workflow/agents/11-video-editor.md` | `out/*.mp4` (9:16 NVENC), `out/poster.jpg`, `out/sheet.png` |
 | 12 | Quality Control Agent | `workflow/agents/12-quality-control.md` | `out/qc-report.md`, `out/review.md` (`SHIP` or `FIX`) |

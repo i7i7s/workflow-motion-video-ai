@@ -35,10 +35,20 @@ if (-not $SkipExternalRepos) {
         New-Item -ItemType Directory -Force -Path $dst | Out-Null
         Get-ChildItem -Path $repo.register_skill -Force | Where-Object { $_.Name -ne ".git" } | Copy-Item -Destination $dst -Recurse -Force
       }
+      if ($alias -in @("img2threejs", "remotion-best-practices")) {
+        $claudeDst = ".claude/skills/$alias"
+        if ((Test-Path $repo.register_skill) -and (-not (Test-Path $claudeDst))) {
+          New-Item -ItemType Directory -Force -Path $claudeDst | Out-Null
+          Get-ChildItem -Path $repo.register_skill -Force | Where-Object { $_.Name -ne ".git" } | Copy-Item -Destination $claudeDst -Recurse -Force
+        }
+      }
     }
   }
   if (Test-Path "tools/lemo-opuscar/package.json") {
     npm --prefix tools/lemo-opuscar install
+  }
+  if (Test-Path "tools/claude-animation-base/package.json") {
+    npm --prefix tools/claude-animation-base install
   }
 }
 
